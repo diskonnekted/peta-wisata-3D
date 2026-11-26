@@ -794,7 +794,7 @@ window.PW = window.PW || {};
       }
       var berkas = id === 'satelit' ? 'tekstur_satelit.jpg' : 'tekstur_topografi.jpg';
       if (!tekstur[id]) {
-        tekstur[id] = new T.TextureLoader().load('data/' + berkas, function (tx) {
+        tekstur[id] = new T.TextureLoader().load(PW.jalur('data/' + berkas), function (tx) {
           tx.encoding = T.sRGBEncoding;
           tx.anisotropy = renderer.capabilities.getMaxAnisotropy();
           tx.needsUpdate = true;

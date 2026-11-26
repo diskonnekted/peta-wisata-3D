@@ -7,7 +7,47 @@ window.PW = window.PW || {};
 (function (PW) {
   'use strict';
 
-  var AKAR = 'data/';
+  /* ── titik akar ─────────────────────────────────────────────────
+     Semua jalur aset dihitung dari folder tempat index.html berada,
+     bukan dari bentuk URL-nya. Tanpa ini situs hanya jalan di akar
+     domain ("/"), dan mati begitu dipasang di subpath seperti
+     "/peta-wisata-3D/" — semua fetch dan tekstur akan menunjuk ke
+     "/data/…" yang tidak ada.
+
+     <script> yang sedang dieksekusi berasal dari js/, jadi membuang
+     "js/data.js" dari src-nya menyisakan folder index.html. Kalau
+     deteksi gagal (mis. skrip digabung atau dimuat sebagai modul),
+     cadangannya folder dari location.pathname. */
+  function hitungAkar() {
+    var akar = '';
+    try {
+      var s = document.currentScript;
+      if (s && s.src) {
+        akar = s.src.replace(/[?#].*$/, '')   /* buang ?v=1 / #x */
+          .replace(/\/[^\/]*$/, '/')          /* buang "data.js" */
+          .replace(/js\/$/, '');              /* buang "js/" */
+      }
+    } catch (e) { akar = ''; }
+    if (!akar) {
+      /* Cadangan bila currentScript tidak terbaca (skrip digabung atau
+         dimuat sebagai modul): pakai URL halaman. "/x/" tetap "/x/",
+         "/x/a.html" jadi "/x/", "/x" jadi "/x/" supaya garis miring
+         penutupnya tidak hilang. */
+      var p = location.pathname;
+      akar = /\/$/.test(p) ? p
+        : (/\.[^\/]+$/.test(p) ? p.replace(/[^\/]*$/, '/') : p + '/');
+    }
+    return akar;
+  }
+
+  var akar = hitungAkar();
+
+  /** Gabungkan jalur relatif ke titik akar; buang "/" di depan. */
+  PW.jalur = function (p) {
+    return akar + String(p).replace(/^\/+/, '');
+  };
+
+  var AKAR = PW.jalur('data/');
   var simpan = {};
 
   PW.ambil = function (nama) {

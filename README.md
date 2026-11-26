@@ -17,6 +17,23 @@ python -m http.server 8124
 
 Buka **http://localhost:8124/**
 
+## Publikasi
+
+Situs bisa dipasang di akar domain maupun di subpath, termasuk **GitHub Pages** (repo `diskonnekted/peta-wisata-3D` → `Settings → Pages → Deploy from branch: main`, folder `/ (root)`). Hasilnya di `https://diskonnekted.github.io/peta-wisata-3D/`.
+
+Ini bisa karena **semua jalur dihitung dari lokasi `index.html`, bukan dari akar domain.** Titik akarnya dihitung sekali di `js/data.js`:
+
+```js
+PW.jalur('data/wisata.json')   // -> "…/peta-wisata-3D/data/wisata.json"
+```
+
+`PW.jalur` mengambil folder dari `src` skrip yang sedang dieksekusi (`document.currentScript`), jadi hasilnya benar di `/` maupun di `/peta-wisata-3D/`. Tidak ada yang perlu diubah saat pindah hosting. Aturan untuk perubahan berikutnya:
+
+- **Jangan** menulis jalur absolut seperti `fetch('/data/x.json')` — pakai `PW.jalur('data/x.json')`. Jalur absolut mengunci situs ke akar domain.
+- `src`/`href` di `index.html` dan `url()` di CSS boleh relatif biasa (`js/app.js`, `gambar/x.jpg`) — keduanya sudah relatif terhadap dokumen.
+- Jalur di `data/foto.json` disimpan relatif ke akar situs (`gambar/wisata-0019.jpg`) dan dibungkus `PW.jalur` saat dipakai. Jangan menulisnya dengan `/` di depan.
+- Nama berkas **peka huruf besar-kecil** di GitHub Pages (Linux). `Gambar/Foo.JPG` ≠ `gambar/foo.jpg`.
+
 ## Membangun ulang data
 
 ```powershell
@@ -123,3 +140,7 @@ Pencarian (menjangkau nama, wilayah, dan isi keterangan) · penyaring 4 kategori
 ## Peramban
 
 Chrome/Edge 90+, Firefox 90+, Safari 15+. Butuh WebGL. Menghormati `prefers-reduced-motion`.
+
+## Memperbarui dependensi
+
+`vendor/` berisi Three.js r128 dan OrbitControls r128, disalin apa adanya (bukan dari npm). Keduanya dimuat sebagai `<script>` biasa dan menempelkan diri ke `window.THREE`. Kalau kelak diganti versi lain, perhatikan bahwa r128 masih memakai `THREE.sRGBEncoding` dan `outputEncoding`; r152 ke atas menggantinya dengan `outputColorSpace` dan `SRGBColorSpace`, sehingga `js/app.js` perlu disesuaikan.

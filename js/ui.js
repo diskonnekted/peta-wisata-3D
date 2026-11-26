@@ -296,9 +296,11 @@ window.PW = window.PW || {};
     var pfoto = PW.foto && PW.foto[it.id];
     var src = '';
     if (pfoto && pfoto.berkas) {
-      src = pfoto.berkas;
+      src = PW.jalur(pfoto.berkas);
     } else if (it.foto) {
-      src = it.foto.indexOf('http') === 0 ? it.foto : 'gambar/' + it.foto.split('/').pop();
+      src = it.foto.indexOf('http') === 0
+        ? it.foto
+        : PW.jalur('gambar/' + it.foto.split('/').pop());
     }
     if (src) {
       img.hidden = false;
