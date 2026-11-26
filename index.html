@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Peta Wisata 3D Kabupaten Banjarnegara — Dari Puncak Prau sampai Riak Serayu</title>
+<meta name="description" content="Jelajahi 132 destinasi wisata Kabupaten Banjarnegara dalam peta tiga dimensi: batas kecamatan dan desa, jalan, sungai, serta relief Pegunungan Dieng.">
+<meta name="theme-color" content="#12331f">
+<link rel="stylesheet" href="css/wisata.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%2312331f'/><path d='M5 24l7-12 5 8 3-4 7 8z' fill='%237fd39b'/></svg>">
+</head>
+<body>
+
+<!-- ══════════════════════ Panggung 3D ══════════════════════ -->
+<div id="panggung">
+  <div id="kanvas"></div>
+  <div id="label-layer" aria-hidden="true"></div>
+  <div id="sorot" aria-hidden="true"></div>
+</div>
+
+<!-- ══════════════════════ Pemuatan ══════════════════════ -->
+<div id="pemuatan" role="status" aria-live="polite">
+  <div class="muat-inner">
+    <svg class="muat-lambang" viewBox="0 0 64 64" aria-hidden="true">
+      <path d="M4 50 L22 16 L34 38 L42 26 L60 50 Z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>
+      <circle cx="47" cy="13" r="4.5" fill="currentColor"/>
+    </svg>
+    <p class="muat-kicker">Kabupaten Banjarnegara</p>
+    <h1 class="muat-judul">Peta Wisata<span>3D</span></h1>
+    <p class="muat-tag">Dari puncak Prau sampai riak Serayu</p>
+    <div class="muat-bar"><i id="muat-isi"></i></div>
+    <p class="muat-status" id="muat-status">Menyiapkan relief Pegunungan Dieng…</p>
+    <button id="muat-mulai" class="btn-mulai" hidden>Masuk ke peta</button>
+  </div>
+</div>
+
+<!-- ══════════════════════ Kepala ══════════════════════ -->
+<header id="kepala">
+  <a class="merek" href="#" id="merek">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 26L13 8l6 10 3.5-6L29 26z" fill="currentColor"/></svg>
+    <span class="merek-teks">
+      <b>Peta Wisata</b>
+      <i>Banjarnegara</i>
+    </span>
+  </a>
+
+  <div class="kepala-aksi">
+    <button class="tombol-ikon" id="tombol-keliling" title="Keliling otomatis" aria-label="Keliling otomatis">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>
+      <span>Keliling</span>
+    </button>
+    <button class="tombol-ikon" id="tombol-lapisan" title="Lapisan peta" aria-label="Lapisan peta">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5 9-5zm0 8.5l9 5-9 5-9-5 9-5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+      <span>Lapisan</span>
+    </button>
+    <button class="tombol-ikon" id="tombol-tentang" title="Tentang peta" aria-label="Tentang peta">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.6" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 11v5M12 7.8v.3" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<!-- ══════════════════════ Panel kiri ══════════════════════ -->
+<aside id="panel" aria-label="Penjelajah destinasi">
+  <div class="panel-tarik" id="panel-tarik" aria-hidden="true"><i></i></div>
+
+  <div class="cari">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.4" fill="none" stroke="currentColor" stroke-width="1.9"/><path d="M16 16l4.2 4.2" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+    <input id="cari" type="search" placeholder="Cari destinasi, desa, kecamatan…" autocomplete="off" aria-label="Cari destinasi">
+    <button id="cari-bersih" class="cari-bersih" hidden aria-label="Hapus pencarian">×</button>
+  </div>
+
+  <div class="saring" id="saring" role="group" aria-label="Saring kategori"></div>
+
+  <div class="tab" role="tablist">
+    <button class="tab-tombol aktif" data-tab="destinasi" role="tab">Destinasi</button>
+    <button class="tab-tombol" data-tab="wilayah" role="tab">Wilayah</button>
+    <span class="tab-jumlah" id="tab-jumlah">132</span>
+  </div>
+
+  <div class="daftar" id="daftar" role="tabpanel"></div>
+
+  <p class="panel-kaki" id="panel-kaki">
+    Sumber data: Peta Wisata Kabupaten Banjarnegara (KML) · RBI/BIG · OpenStreetMap
+  </p>
+</aside>
+
+<!-- ══════════════════════ Kartu detail ══════════════════════ -->
+<article id="kartu" hidden aria-live="polite">
+  <button class="kartu-tutup" id="kartu-tutup" aria-label="Tutup">×</button>
+  <div class="kartu-media" id="kartu-media">
+    <img id="kartu-foto" alt="" hidden>
+    <div class="kartu-lambang" id="kartu-lambang"></div>
+    <p class="kartu-kat" id="kartu-kat"></p>
+    <p class="kartu-sumber" id="kartu-sumber" hidden></p>
+  </div>
+  <div class="kartu-isi">
+    <h2 id="kartu-nama"></h2>
+    <p class="kartu-ket" id="kartu-ket"></p>
+    <dl class="kartu-meta" id="kartu-meta"></dl>
+    <section class="kartu-info" id="kartu-info" hidden>
+      <p class="info-ringkas" id="kartu-ringkas"></p>
+      <div class="info-blok" id="kartu-daya-blok">
+        <h3 class="info-judul">Daya tarik</h3>
+        <ul class="info-daftar" id="kartu-daya"></ul>
+      </div>
+      <div class="info-blok" id="kartu-fasilitas-blok">
+        <h3 class="info-judul">Fasilitas</h3>
+        <ul class="info-daftar info-fasilitas" id="kartu-fasilitas"></ul>
+      </div>
+      <div class="info-blok" id="kartu-akses-blok">
+        <h3 class="info-judul">Akses</h3>
+        <p class="info-teks" id="kartu-akses"></p>
+      </div>
+      <div class="info-blok" id="kartu-tips-blok">
+        <h3 class="info-judul">Catatan berkunjung</h3>
+        <p class="info-teks" id="kartu-tips"></p>
+      </div>
+    </section>
+  </div>
+  <div class="kartu-kaki">
+    <div class="kartu-aksi">
+      <button class="btn btn-utama" id="kartu-fokus">Fokuskan</button>
+      <a class="btn btn-garis" id="kartu-rute" target="_blank" rel="noopener">Rute</a>
+    </div>
+  </div>
+</article>
+
+<!-- ══════════════════════ HUD kanan bawah ══════════════════════ -->
+<div id="hud">
+  <div class="kompas" id="kompas" title="Klik untuk menghadap utara">
+    <svg viewBox="0 0 44 44" aria-hidden="true">
+      <circle cx="22" cy="22" r="19" fill="none" stroke="currentColor" stroke-opacity=".25" stroke-width="1.2"/>
+      <g id="kompas-jarum">
+        <path d="M22 5.5l4.4 15.2L22 17.6l-4.4 3.1z" fill="currentColor"/>
+        <path d="M22 38.5l-4.4-15.2 4.4 3.1 4.4-3.1z" fill="currentColor" fill-opacity=".35"/>
+      </g>
+      <text x="22" y="3.4" text-anchor="middle" font-size="5.6" fill="currentColor" font-weight="700">U</text>
+    </svg>
+  </div>
+
+  <button class="zoom" id="zoom-masuk" aria-label="Perbesar">+</button>
+  <button class="zoom" id="zoom-keluar" aria-label="Perkecil">−</button>
+</div>
+
+<!-- ══════════════════════ Dasar peta: legenda + skala ══════════════════════ -->
+<div id="dasar">
+  <div id="legenda">
+    <p class="legenda-judul">Ketinggian</p>
+    <div class="legenda-bar" id="legenda-bar"></div>
+    <div class="legenda-ska" id="legenda-ska"></div>
+    <p class="legenda-kat" id="legenda-kat"></p>
+  </div>
+  <div class="skala">
+    <div class="skala-garis" id="skala-garis"><i></i></div>
+    <span id="skala-teks">5 km</span>
+  </div>
+</div>
+
+<!-- ══════════════════════ Laci lapisan ══════════════════════ -->
+<section id="lapisan" hidden aria-label="Lapisan peta">
+  <div class="lapisan-kepala">
+    <h3>Lapisan peta</h3>
+    <button class="kartu-tutup" id="lapisan-tutup" aria-label="Tutup">×</button>
+  </div>
+  <p class="lapisan-sub">Rupa bumi</p>
+  <div class="pilihan-basemap" id="pilihan-basemap"></div>
+  <p class="lapisan-sub">Isi peta</p>
+  <div class="lapisan-isi" id="lapisan-isi"></div>
+</section>
+
+<!-- ══════════════════════ Tentang ══════════════════════ -->
+<section id="tentang" hidden aria-label="Tentang peta">
+  <button class="kartu-tutup" id="tentang-tutup" aria-label="Tutup">×</button>
+  <p class="tentang-kicker">Peta Wisata 3D</p>
+  <h2>Banjarnegara</h2>
+  <p class="tentang-teks">
+    Kabupaten Banjarnegara membentang dari dataran rendah di selatan hingga
+    dataran tinggi Dieng di utara — selisih ketinggian lebih dari dua ribu meter
+    dalam jarak sekitar 41 kilometer. Peta ini menampilkan seluruh destinasi
+    wisata terdata beserta batas wilayah, jaringan jalan, dan sungai.
+  </p>
+  <div class="tentang-stat" id="tentang-stat"></div>
+  <p class="tentang-teks kecil">
+    Relief tiga dimensi dibangun dari model terrain 16-bit; ketinggian yang
+    tertera adalah hasil sampel model (<i>digital elevation model</i>), bukan
+    hasil pengukuran lapangan. Data destinasi bersumber dari KML Peta Wisata
+    Kabupaten Banjarnegara; batas wilayah, jalan, dan sungai dari RBI/BIG
+    serta OpenStreetMap.
+  </p>
+  <p class="tentang-teks kecil">
+    Geser untuk memutar · gulir untuk memperbesar · klik penanda untuk membuka
+    keterangan · tombol <b>1–4</b> menyaring kategori · <b>Esc</b> menutup kartu.
+  </p>
+</section>
+
+<!-- ══════════════════════ Petunjuk & pengumuman ══════════════════════ -->
+<div id="petunjuk" aria-hidden="true">
+  <span><b>Geser</b> putar</span>
+  <span><b>Gulir</b> perbesar</span>
+  <span><b>Klik</b> destinasi</span>
+</div>
+<div id="pengumuman" role="status" aria-live="polite"></div>
+
+<script src="vendor/three.min.js"></script>
+<script src="vendor/OrbitControls.js"></script>
+<script src="js/data.js"></script>
+<script src="js/build.js"></script>
+<script src="js/ikon.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

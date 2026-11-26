@@ -1,0 +1,960 @@
+{
+  "wisata-0001": {
+    "ringkas": "Hutan jati rakyat di dataran rendah Punggelan yang dikelola sebagai tujuan edukasi budaya dan outbound untuk rombongan sekolah maupun keluarga.",
+    "daya": ["Jalur teduh di antara batang jati yang tegak dan rapat", "Paket edukasi budaya dan outbound untuk rombongan", "Suasana desa pertanian Punggelan yang masih lengang"],
+    "akses": "Ke utara dari Kota Banjarnegara menuju Punggelan; jalan kabupaten beraspal sampai tepi lokasi.",
+    "tips": "Paket rombongan sebaiknya dipesan lebih dulu. Datang pagi karena naungan jati membuat area cepat gelap menjelang sore.",
+    "sumber": "KML Peta Wisata Banjarnegara"
+  },
+  "wisata-0002": {
+    "ringkas": "Gardu pandang di punggung bukit wilayah Punggelan, menghadap hamparan sawah dan dataran rendah utara Banjarnegara.",
+    "daya": ["Bentang sawah dan perbukitan dari titik tinggi", "Tempat menunggu matahari terbit dan lapisan kabut pagi", "Udara jauh lebih sejuk daripada kota karena berada di 776 m dpl"],
+    "akses": "Dari Punggelan naik lewat jalan desa menanjak; bagian akhir lebih aman dengan kendaraan roda dua.",
+    "tips": "Datang sebelum pukul 06.00 untuk kabut. Bawa jaket tipis, angin di gardu pandang cukup kencang.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0003": {
+    "ringkas": "Bukit rendah di dataran selatan Mandiraja yang dibuka warga sebagai titik pandang dan tempat bersantai sore.",
+    "daya": ["Pandangan ke hamparan sawah Mandiraja", "Kunjungan singkat yang ringan, cocok dibawa bersama anak", "Garis perbukitan selatan saat matahari terbenam"],
+    "akses": "Ke selatan dari Kota Banjarnegara menuju Mandiraja; jalan desa beraspal sampai kaki bukit.",
+    "tips": "Bawa alas duduk dan air minum, fasilitas di puncak biasanya terbatas.",
+    "sumber": "KML"
+  },
+  "wisata-0005": {
+    "ringkas": "Bukit di wilayah Banjarmangu dengan jalur setapak menuju puncak dan pandangan terbuka ke bentang perbukitan barat Banjarnegara.",
+    "daya": ["Pendakian ringan lewat setapak bervegetasi perdu", "Bentang perbukitan barat dari titik tertinggi", "Bisa disambung dengan perjalanan ke kawasan Wanayasa"],
+    "akses": "Ke barat laut dari kota lewat Banjarmangu, lalu jalan desa Pekandangan; bagian akhir berupa setapak.",
+    "tips": "Pakai sepatu bersol karet. Setapak menjadi licin setelah hujan.",
+    "sumber": "KML"
+  },
+  "wisata-0004": {
+    "ringkas": "Bumi perkemahan di ketinggian hampir 2.000 m di Desa Bakal, pada jalur Dieng sisi Banjarnegara, dengan malam yang dingin dan langit gelap.",
+    "daya": ["Berkemah di ketinggian Dieng dengan suhu malam 6–10 °C", "Langit malam relatif bersih untuk mengamati bintang", "Pangkalan yang strategis untuk menjelajah kawah dan candi Dieng"],
+    "akses": "Naik ke Dieng melalui Batur. Jalan aspal sempit, berkelok, dan sering berkabut setelah sore.",
+    "tips": "Bawa kantong tidur dan pakaian berlapis. Pada Juli–Agustus suhu dini hari bisa mendekati 0 °C.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0006": {
+    "ringkas": "Bukit di Desa Petir, Purwanegara, yang dibuka sebagai titik pandang dengan latar perbukitan selatan dan hamparan sawah.",
+    "daya": ["Panorama perbukitan selatan Banjarnegara", "Titik foto matahari terbit", "Akses ringan dari jalan kabupaten Purwanegara"],
+    "akses": "Ke selatan dari kota menuju Purwanegara, lalu jalan desa Petir; tanjakan pendek di bagian akhir.",
+    "tips": "Bawa air minum sendiri. Warung di sekitar titik pandang tidak selalu buka di hari kerja.",
+    "sumber": "KML"
+  },
+  "wisata-0007": {
+    "ringkas": "Bukit rendah di Kalitengah, Purwanegara, dengan pandangan ke lembah dan persawahan dataran selatan.",
+    "daya": ["Bentang sawah dari ketinggian sekitar 240 m dpl", "Lokasi santai sore dengan akses kendaraan sampai dekat puncak", "Latar perbukitan di sisi timur"],
+    "akses": "Ke selatan dari kota menuju Purwanegara lalu Kalitengah; jalan aspal desa sampai dekat puncak.",
+    "tips": "Waktu terbaik menjelang matahari terbenam. Bawa obat nyamuk bila duduk lama.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0008": {
+    "ringkas": "Bukit di Desa Sawal, Sigaluh, di perbukitan barat daya Kota Banjarnegara pada ketinggian sekitar 620 m.",
+    "daya": ["Pandangan ke arah kota dan lembah Sungai Serayu", "Udara sejuk khas perbukitan 600-an meter", "Jalur pendakian ringan untuk sore hari"],
+    "akses": "Ke barat daya dari kota menuju Sigaluh, lalu jalan desa Sawal yang menanjak.",
+    "tips": "Jalur desa sempit. Kendaraan roda dua lebih praktis daripada mobil.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0009": {
+    "ringkas": "Bukit di Kelurahan Argasoka, hanya beberapa kilometer dari pusat kota, dengan area perkemahan dan pemandangan kota dari atas.",
+    "daya": ["Camping ground terdekat dari pusat Kota Banjarnegara", "Pemandangan lampu kota pada malam hari", "Cocok untuk kemah pemula karena aksesnya mudah"],
+    "akses": "Dari pusat kota menuju Argasoka; jalan aspal menanjak, bisa dilalui mobil sampai area parkir.",
+    "tips": "Bawa tenda dan perlengkapan sendiri. Untuk rombongan, koordinasikan dulu dengan pengelola.",
+    "sumber": "KML Peta Wisata Banjarnegara"
+  },
+  "wisata-0010": {
+    "ringkas": "Bukit di Desa Salamerta, Mandiraja, yang dikembangkan sebagai bike park dengan lintasan tanah untuk sepeda gunung.",
+    "daya": ["Lintasan sepeda gunung dengan tanjakan dan turunan tanah", "Bentang sawah Mandiraja dari sisi bukit", "Titik kumpul komunitas pesepeda lokal"],
+    "akses": "Ke selatan dari kota menuju Mandiraja lalu Salamerta; jalan desa beraspal sampai area parkir.",
+    "tips": "Wajib memakai helm dan sarung tangan. Periksa kondisi lintasan setelah hujan karena tanahnya lepas.",
+    "sumber": "KML"
+  },
+  "wisata-0011": {
+    "ringkas": "Bukit di Dieng Kulon pada ketinggian 2.100 m, dikenal sebagai titik pandang dengan jalur bermain sepeda dan pemandangan deretan gunung di sekeliling dataran tinggi.",
+    "daya": ["Panorama dataran tinggi Dieng dari titik tertinggi", "Jalur sepeda dan jalur setapak di punggung bukit", "Kabut pagi yang bergerak cepat di antara lembah"],
+    "akses": "Naik ke Dieng melalui Batur, lalu masuk dari Dieng Kulon. Jalan sempit dan berkelok, sering berkabut.",
+    "tips": "Suhu 12–20 °C pada siang hari dan 6–10 °C pada malam. Selalu bawa jaket meskipun datang siang.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0012": {
+    "ringkas": "Bukit di Desa Petuguran, Punggelan, sekitar 790 m dpl, dengan pandangan ke perbukitan utara dan hamparan kebun warga.",
+    "daya": ["Bentang perbukitan utara Banjarnegara", "Udara sejuk dan jalur pendakian yang pendek", "Latar kebun dan hutan rakyat yang masih rapat"],
+    "akses": "Dari Punggelan masuk ke Petuguran lewat jalan desa menanjak.",
+    "tips": "Tanyakan jalur ke warga setempat, sebagian persimpangan setapak tidak bertanda.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0013": {
+    "ringkas": "Jalur pendakian ke kompleks Bukit Sipandu lewat Dusun Pawuhan di Karangtengah, salah satu rute menuju puncak di sisi barat dataran tinggi Dieng.",
+    "daya": ["Rute pendakian ke punggung Sipandu dari sisi Karangtengah", "Pemandangan kawah dan savana Dieng dari jalur atas", "Titik awal yang lebih sepi daripada jalur utama Dieng"],
+    "akses": "Naik ke Dieng melalui Batur lalu ke Karangtengah; selebihnya jalur setapak menanjak.",
+    "tips": "Pendakian ini bukan jalur wisata biasa. Pakai pemandu lokal dan mulai pagi agar tidak terkejar kabut sore.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0014": {
+    "ringkas": "Bukit Watu Gendol di Desa Wanayasa, sekitar 1.325 m dpl, di jantung dataran tinggi Wanayasa yang sejuk dan padat kebun sayur.",
+    "daya": ["Pemandangan kebun kentang, kol, dan wortel di lereng", "Udara sejuk khas Wanayasa yang berhawa dingin", "Titik pandang perbukitan utara Banjarnegara"],
+    "akses": "Sekitar 27 km dari Kota Banjarnegara lewat Banjarmangu; jalan kabupaten beraspal dengan tanjakan di bagian akhir.",
+    "tips": "Wanayasa berhawa dingin. Bawa jaket dan datang sebelum kabut turun pada sore hari.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0015": {
+    "ringkas": "Titik pandang di Desa Glempang, Mandiraja, yang dibuka warga dan Perhutani pada akhir 2017 dari lahan pertanian, sekitar 30 menit dari Kota Banjarnegara.",
+    "daya": ["Matahari terbit dan terbenam di atas hamparan sawah dan perbukitan", "Bukit batu dengan latar hijau khas Mandiraja", "Dikelola pemuda desa lewat pokdarwis bersama Perhutani"],
+    "akses": "Sekitar 30 menit dari kota. Hanya bisa dilalui sepeda motor; jalan rusak dan sempit, mobil sulit lewat, dan tidak ada angkutan umum.",
+    "tips": "Datang dengan roda dua. Bawa jaket tipis untuk menunggu matahari terbit.",
+    "sumber": "Wikipedia bahasa Indonesia"
+  },
+  "wisata-0016": {
+    "ringkas": "Bumi perkemahan di Desa Pagedongan, sekitar 7 km ke selatan dari Kota Banjarnegara, sering dipakai untuk kemah sekolah dan kegiatan pramuka.",
+    "daya": ["Lapangan luas untuk kemah rombongan besar", "Pemandangan perbukitan selatan dari tepi lapangan", "Dekat dari kota sehingga mudah dijangkau"],
+    "akses": "Sekitar 7 km ke selatan dari kota lewat Twelagiri; jalan aspal, bagian akhir menanjak.",
+    "tips": "Untuk kegiatan rombongan, ajukan izin dan pesan lapangan lebih dulu. Bawa perlengkapan air bersih sendiri.",
+    "sumber": "KML & data kecamatan"
+  },
+  "wisata-0017": {
+    "ringkas": "Titik pandang matahari terbit di Karangtengah, Kabupaten Banjarnegara, pada ketinggian 1.890 m di sisi barat dataran tinggi Dieng.",
+    "daya": ["Matahari terbit di atas lautan kabut Dieng", "Lereng pertanian kentang dan sayur di sekeliling", "Lokasi yang lebih sepi daripada titik pandang utama Dieng"],
+    "akses": "Naik ke Dieng melalui Batur lalu ke Karangtengah; jalan desa sempit dan menanjak.",
+    "tips": "Berangkat dari penginapan sebelum pukul 04.30. Suhu dini hari 6–10 °C, pada Juli–Agustus bisa mendekati 0 °C.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0018": {
+    "ringkas": "Kawasan cagar alam di Desa Pesangkalan, Pagedongan, berupa hutan lindung di perbukitan selatan yang dijaga keasliannya.",
+    "daya": ["Hutan alam yang rapat dan relatif utuh", "Jalur setapak di antara pohon besar dan pakis", "Bagian dari rangkaian perbukitan selatan Pagedongan"],
+    "akses": "Sekitar 7 km ke selatan dari kota lalu masuk Desa Pesangkalan; bagian akhir berupa jalan desa dan setapak.",
+    "tips": "Cagar alam bukan taman rekreasi. Jangan memetik tanaman atau meninggalkan sampah, dan laporkan rencana kunjungan ke pengelola.",
+    "sumber": "KML"
+  },
+  "wisata-0022": {
+    "ringkas": "Air terjun di Desa Pekasiran, Batur, pada ketinggian 1.842 m di lereng utara dataran tinggi Dieng.",
+    "daya": ["Air terjun di antara vegetasi pegunungan yang lebat", "Udara dingin khas Dieng sepanjang hari", "Bisa dikombinasikan dengan kunjungan ke Kawah Sinila dan Telaga Dringo"],
+    "akses": "Naik ke Dieng melalui Batur lalu ke Pekasiran; jalan desa menanjak, dilanjutkan setapak menuju air terjun.",
+    "tips": "Batu di sekitar air terjun licin dan airnya sangat dingin. Pakai alas kaki yang mencengkeram.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0023": {
+    "ringkas": "Air terjun di kawasan Pejawaran, dataran tinggi utara Banjarnegara, dengan air gunung yang dingin dan jernih. Berada pada aliran sungai yang sama dengan Curug Merawu.",
+    "daya": ["Air dingin dan jernih dari lereng utara", "Dinding tebing berlumut dengan vegetasi rapat", "Berada di jalur yang sama dengan Curug Merawu sehingga bisa dikunjungi sekaligus"],
+    "akses": "Sekitar 33 km dari Kota Banjarnegara menuju Pejawaran; jalan desa menanjak dan menyempit di bagian akhir.",
+    "tips": "Debit air paling deras pada musim hujan, tetapi jalur setapak ikut licin. Hindari turun saat hujan lebat.",
+    "sumber": "Wikipedia bahasa Indonesia & KML"
+  },
+  "wisata-0024": {
+    "ringkas": "Air terjun di Desa Tempuran, Wanayasa, pada ketinggian 1.616 m di dataran tinggi utara yang berhawa dingin.",
+    "daya": ["Air terjun di lingkungan kebun sayur dataran tinggi", "Udara dingin Wanayasa yang menusuk pada pagi hari", "Lokasi yang masih sepi pengunjung"],
+    "akses": "Sekitar 27 km dari kota lewat Banjarmangu menuju Wanayasa lalu Tempuran; bagian akhir jalan desa menanjak.",
+    "tips": "Bawa jaket dan alas kaki anti licin. Jalur setapak di dataran tinggi mudah berlumpur.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0025": {
+    "ringkas": "Air terjun di Desa Kalitengah, Purwanegara, di dataran rendah selatan pada ketinggian sekitar 204 m.",
+    "daya": ["Air terjun dataran rendah yang mudah dijangkau", "Suasana pedesaan Purwanegara dengan sawah dan sungai", "Cocok untuk kunjungan singkat tanpa pendakian panjang"],
+    "akses": "Ke selatan dari kota menuju Purwanegara lalu Kalitengah; jalan desa beraspal sampai dekat lokasi.",
+    "tips": "Lokasi bertipe kunjungan singkat. Bawa bekal karena warung di sekitar tidak selalu buka.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0026": {
+    "ringkas": "Air terjun di Desa Jalatunda, Mandiraja, pada ketinggian sekitar 207 m di dataran rendah selatan Banjarnegara.",
+    "daya": ["Air terjun kecil dengan kolam di bawahnya", "Berada di jalur pedesaan Mandiraja yang tenang", "Mudah dijangkau tanpa pendakian berat"],
+    "akses": "Ke selatan dari kota menuju Mandiraja lalu Jalatunda; jalan desa beraspal, bagian akhir berupa setapak pendek.",
+    "tips": "Hindari turun ke kolam saat air keruh setelah hujan di hulu.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0027": {
+    "ringkas": "Air terjun di Desa Grogol, Pejawaran, pada 1.398 m dpl, satu aliran dengan Curug Genting di dataran tinggi utara.",
+    "daya": ["Air terjun di lembah sungai gunung yang dingin", "Vegetasi lebat dan batu besar di dasar lembah", "Bisa disatukan dengan kunjungan ke Curug Genting"],
+    "akses": "Ke utara menuju Pejawaran lewat Karangkobar atau Wanayasa; bagian akhir jalan desa menanjak dan sempit.",
+    "tips": "Jalur turun ke lembah cukup curam. Pakai sepatu dan hindari membawa barang berlebih.",
+    "sumber": "Wikipedia bahasa Indonesia & KML"
+  },
+  "wisata-0028": {
+    "ringkas": "Air terjun di Desa Legoksayem, Wanayasa, pada 1.242 m dpl di perbukitan utara Banjarnegara.",
+    "daya": ["Air terjun di lereng kebun sayur dataran tinggi", "Pemandangan lembah dari jalur menuju lokasi", "Udara sejuk Wanayasa sepanjang hari"],
+    "akses": "Sekitar 27 km dari kota lewat Banjarmangu menuju Wanayasa lalu Legoksayem; jalan desa menanjak.",
+    "tips": "Datang pagi saat kabut belum tebal. Bawa jaket tipis dan alas kaki bersol karet.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0029": {
+    "ringkas": "Air terjun bertingkat di Desa Kemiri, Sigaluh, yang namanya diambil dari kata pitu — tujuh — karena airnya jatuh berundak, bukan satu terjunan utuh.",
+    "daya": ["Tujuh undakan air terjun yang dipisah kolam-kolam kecil", "Suasana hutan di perbukitan barat daya Banjarnegara", "Setiap undakan punya kolam sendiri untuk berhenti sejenak"],
+    "akses": "Ke barat daya dari kota menuju Sigaluh lalu Kemiri; jalan desa sampai titik awal, dilanjutkan setapak menuruni lembah.",
+    "tips": "Jalur turun ke lembah curam dan licin. Hitung waktu pulang karena mendaki kembali memakan tenaga.",
+    "sumber": "Wikipedia bahasa Indonesia & KML"
+  },
+  "wisata-0030": {
+    "ringkas": "Air terjun setinggi sekitar 120 m di Desa Pesangkalan, Pagedongan, dengan beberapa undakan alami yang mengikuti bentuk tebing batu.",
+    "daya": ["Terjunan tinggi sekitar 120 m dengan beberapa tingkat alami", "Jalan masuk berderet pohon pinus dan damar", "Dikelola bersama warga, dengan jalur tangga menuju dasar air terjun"],
+    "fasilitas": ["Area parkir", "Tangga dan jalur ke air terjun", "Rest area", "Area perkemahan"],
+    "akses": "Sekitar 7 km ke selatan dari kota lewat Twelagiri menuju Pagedongan lalu Pesangkalan; jalan desa menanjak, dilanjutkan tangga.",
+    "tips": "Bawa air minum. Tangga menuju dasar cukup panjang, siapkan tenaga untuk naik kembali.",
+    "sumber": "Wikipedia bahasa Indonesia"
+  },
+  "wisata-0031": {
+    "ringkas": "Air terjun sekitar 15 m di Desa Petir, Kecamatan Purwanegara, di ujung jalan setapak yang menembus lembah sempit. Sekitar 20 km atau 43 menit berkendara dari Kota Banjarnegara.",
+    "daya": ["Dinding lembah curam yang tertutup pohon dan tanaman merambat", "Bongkahan batu besar di dasar sungai", "Masih sangat alami dan belum tertata rapi sebagai objek wisata"],
+    "akses": "Sekitar 20 km ke selatan dari kota. Kendaraan berhenti di ujung jalan, sisanya hanya bisa ditempuh dengan jalan kaki menuruni lembah.",
+    "tips": "Fasilitas masih terbatas. Bawa air minum, alas kaki yang kuat, dan rencanakan pulang sebelum gelap.",
+    "sumber": "Wikipedia bahasa Indonesia"
+  },
+  "wisata-0032": {
+    "ringkas": "Catatan kedua untuk Curug Pundung Sewu di Desa Petir, Purwanegara — destinasi yang sama dengan data wisata-0031, tetapi dengan titik koordinat yang berbeda.",
+    "daya": ["Air terjun sekitar 15 m di lembah sempit berbatuan", "Vegetasi lembah yang rapat dan masih liar", "Akses hanya lewat jalan kaki"],
+    "akses": "Sekitar 20 km ke selatan dari kota menuju Petir, lalu jalan kaki menuruni lembah.",
+    "tips": "Satu lokasi dicatat dua kali di peta. Gunakan titik yang paling dekat dengan ujung jalan desa.",
+    "sumber": "Wikipedia bahasa Indonesia & KML"
+  },
+  "wisata-0033": {
+    "ringkas": "Air terjun setinggi sekitar 70 m di perbukitan selatan dataran tinggi Dieng, dengan kolam sedalam kurang lebih 10 m di bawahnya yang masih perawan.",
+    "daya": ["Terjunan sekitar 70 m dengan kolam dalam di dasarnya", "Lingkungan yang masih bersih dan belum banyak dibuka", "Lutung dan kera kadang terlihat di jalur menuju lokasi"],
+    "akses": "Ke timur dari kota menuju Pagentan lalu Tegaljeruk; sebagian jalur melewati tanah warga, dilanjutkan setapak menurun.",
+    "tips": "Minta izin atau ikut pemandu warga karena jalur melewati lahan penduduk. Jangan memberi makan kera liar.",
+    "sumber": "Wikipedia bahasa Indonesia"
+  },
+  "wisata-0035": {
+    "ringkas": "Air terjun setinggi sekitar 100 m di Desa Kasinoman, Kecamatan Kalibening, hanya sekitar 1 km dari jalan utama sehingga termasuk yang paling mudah dijangkau di dataran tinggi timur.",
+    "daya": ["Terjunan tinggi sekitar 100 m dengan dinding tebing", "Hutan pinus di sekeliling lokasi", "Titik foto dan area berenang di kolam bawah"],
+    "fasilitas": ["Toilet", "Mushola", "Warung", "Gazebo"],
+    "akses": "Ke timur laut dari kota menuju Kalibening lalu Kasinoman; sekitar 1 km dari jalan utama, jalan desa beraspal sampai area parkir.",
+    "tips": "Cocok untuk keluarga karena aksesnya ringan. Bawa baju ganti bila ingin berenang di kolam.",
+    "sumber": "Wikipedia bahasa Indonesia"
+  },
+  "wisata-0036": {
+    "ringkas": "Air terjun di Desa Wanaraja, Wanayasa, pada ketinggian 1.256 m di dataran tinggi utara.",
+    "daya": ["Air terjun di antara kebun sayur dataran tinggi", "Udara sejuk Wanayasa yang konsisten dingin", "Lokasi yang masih jarang dikunjungi"],
+    "akses": "Sekitar 27 km dari kota lewat Banjarmangu menuju Wanayasa lalu Wanaraja; bagian akhir jalan desa menanjak.",
+    "tips": "Bawa jaket dan bekal. Warung di sekitar lokasi tidak selalu buka.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0037": {
+    "ringkas": "Air terjun di lembah terpencil wilayah Batur, sering disebut hidden paradise karena letaknya tersembunyi dan perjalanan menuju lokasi menuntut tenaga.",
+    "daya": ["Terjunan air di antara dinding lembah yang tinggi", "Suasana yang masih sunyi dan belum ramai", "Pemandangan lembah yang membayar usaha menuju lokasi"],
+    "akses": "Masuk dari wilayah Batur; jalan desa sampai titik terakhir, dilanjutkan turun lewat setapak. Data peta tidak mencantumkan nama desa, jadi tanyakan arah ke warga.",
+    "tips": "Jangan datang sendirian dan mulai pagi. Jalur turun lembah cukup berat untuk perjalanan pulang.",
+    "sumber": "Wikipedia bahasa Indonesia & KML"
+  },
+  "wisata-0038": {
+    "ringkas": "Air terjun di Desa Kebutuhjurang, Pagedongan, di perbukitan selatan Kota Banjarnegara.",
+    "daya": ["Air terjun di lembah berbatu perbukitan selatan", "Berada satu wilayah dengan Karanggemantung Stone Park", "Suasana pedesaan yang masih tenang"],
+    "akses": "Sekitar 7 km ke selatan dari kota lewat Twelagiri menuju Pagedongan lalu Kebutuhjurang.",
+    "tips": "Jalur setapak bisa licin. Datang pada musim kemarau untuk air yang lebih jernih.",
+    "sumber": "KML"
+  },
+  "wisata-0039": {
+    "ringkas": "Air terjun di Desa Tegaljeruk, Kecamatan Pagentan, di perbukitan timur pada ketinggian 1.259 m.",
+    "daya": ["Air terjun dataran tinggi timur dengan air dingin", "Lingkungan perbukitan yang masih berhutan", "Berada satu desa dengan Curug Sikopel"],
+    "akses": "Ke timur dari kota menuju Pagentan lalu Tegaljeruk; jalan desa menyempit dan menanjak di bagian akhir.",
+    "tips": "Bisa digabung dengan Curug Sikopel dalam satu perjalanan. Bawa alas kaki bersol karet.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0040": {
+    "ringkas": "Air terjun di Desa Karanganyar, Kalibening, pada 1.226 m dpl di dataran tinggi timur Banjarnegara.",
+    "daya": ["Air terjun di lembah berlumut dataran tinggi", "Pemandangan kebun dan hutan di sekeliling", "Udara dingin sepanjang hari"],
+    "akses": "Ke timur laut dari kota menuju Kalibening lalu Karanganyar; bagian akhir jalan desa berbukit.",
+    "tips": "Bawa jaket. Jalur setapak di dataran tinggi cepat berkabut pada sore hari.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0060": {
+    "ringkas": "Goa alam di Desa Ratamba, Kecamatan Pejawaran, di kawasan perbukitan utara pada ketinggian sekitar 1.417 m.",
+    "daya": ["Rongga goa dengan stalaktit dan dinding batu kapur", "Suasana hutan perbukitan Pejawaran di sekeliling", "Pengalaman penelusuran goa yang masih alami"],
+    "akses": "Ke utara menuju Pejawaran lewat Karangkobar atau Wanayasa; bagian akhir jalan desa menanjak.",
+    "tips": "Bawa lampu kepala, jangan hanya mengandalkan lampu ponsel. Gunakan pemandu dan hindari masuk saat hujan karena aliran air di dalam goa bisa naik.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0062": {
+    "ringkas": "Bukit setinggi sekitar 1.799 m di Desa Kasinoman, Kabupaten Banjarnegara, yang oleh warga setempat dinamai Gunung Bromo. Ini bukan Gunung Bromo di Jawa Timur, melainkan puncak lokal di dataran tinggi Kalibening.",
+    "daya": ["Puncak rumput dan perdu dengan pandangan ke dataran tinggi timur", "Jalur pendakian pendek dari sisi desa", "Nama yang sering dikira merujuk ke Bromo di Jawa Timur"],
+    "akses": "Ke timur laut dari kota menuju Kalibening lalu Kasinoman; jalan desa sampai titik awal, dilanjutkan setapak.",
+    "tips": "Sebut Desa Kasinoman saat bertanya arah agar tidak diarahkan ke Bromo Jawa Timur. Bawa jaket, puncak terbuka dan berangin.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0063": {
+    "ringkas": "Gunung di Desa Pringamba, Kecamatan Pandanarum, pada ketinggian 1.131 m, dikenal karena pelangi yang kerap muncul di sisi lembahnya.",
+    "daya": ["Lembah yang sering memunculkan pelangi saat hujan ringan", "Bentang perbukitan Pandanarum dari sisi atas", "Jalur pendakian yang belum ramai"],
+    "akses": "Ke timur dari kota menuju Pandanarum lalu Pringamba; jalan desa menanjak di bagian akhir.",
+    "tips": "Pelangi paling sering muncul sore hari saat hujan ringan. Bawa jas hujan, bukan payung, karena jalurnya terbuka.",
+    "sumber": "KML"
+  },
+  "wisata-0064": {
+    "ringkas": "Puncak di Desa Pekasiran, Kecamatan Batur, pada ketinggian 2.063 m di dataran tinggi Dieng. Nama Gunung Jimat di sini merujuk puncak lokal Banjarnegara, bukan Gunung Jimat di Pemalang.",
+    "daya": ["Puncak 2.063 m dengan pandangan ke kompleks kawah Dieng", "Lereng pertanian kentang dan sayur", "Jalur pendakian di ketinggian yang menuntut kondisi fisik"],
+    "akses": "Naik ke Dieng melalui Batur lalu Pekasiran; jalan desa menanjak, dilanjutkan jalur setapak.",
+    "tips": "Suhu bisa di bawah 10 °C dan angin kencang. Bawa jaket tebal, air minum cukup, dan mulai pagi.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0065": {
+    "ringkas": "Gunung non-vulkanik di Desa Kendaga, Kecamatan Banjarmangu, dengan bentuk punggungan menyerupai punuk unta yang terlihat jelas dari utara Kota Banjarnegara.",
+    "daya": ["Puncak yang memberi pandangan ke Kota Banjarnegara dan Waduk Jenderal Soedirman", "Jalur untuk mendaki, lari lintas alam, panjat tebing, dan berkemah", "Punggungan berbentuk unik yang jadi penanda arah kota"],
+    "akses": "Ke barat laut dari kota menuju Banjarmangu lalu Kendaga; jalan desa beraspal sampai titik awal pendakian.",
+    "tips": "Bawa air minum cukup karena tidak ada sumber air di jalur atas. Hindari mendaki saat hujan, batuan jadi licin.",
+    "sumber": "Wikipedia bahasa Indonesia"
+  },
+  "wisata-0066": {
+    "ringkas": "Gunung di Desa Karekan, Kecamatan Pagentan, pada ketinggian 851 m di perbukitan timur Banjarnegara.",
+    "daya": ["Puncak berbatu dengan pandangan ke perbukitan timur", "Jalur pendakian ringan dari sisi desa", "Formasi batuan di sekitar puncak"],
+    "akses": "Ke timur dari kota menuju Pagentan lalu Karekan; jalan desa menanjak, dilanjutkan setapak.",
+    "tips": "Bawa alas kaki yang mencengkeram, jalur berbatu mudah tergelincir.",
+    "sumber": "KML"
+  },
+  "wisata-0067": {
+    "ringkas": "Gunung di Desa Kalibombong, Kecamatan Kalibening, pada ketinggian 1.102 m di dataran tinggi timur.",
+    "daya": ["Pandangan ke hamparan dataran tinggi Kalibening", "Jalur pendakian yang masih sepi", "Udara sejuk pegunungan"],
+    "akses": "Ke timur laut dari kota menuju Kalibening lalu Kalibombong; bagian akhir jalan desa berbukit.",
+    "tips": "Bawa jaket dan bekal. Jalur setapak jarang dilalui sehingga vegetasi cepat menutup.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0068": {
+    "ringkas": "Gunung Pangonan di Dieng Kulon dengan lereng berupa savana terbuka. Punggungnya menjadi salah satu pembatas alami Telaga Merdada.",
+    "daya": ["Savana terbuka di lereng gunung di ketinggian 2.092 m", "Pandangan ke Telaga Merdada dari sisi atas", "Jalur pendakian pendek dengan pemandangan yang cepat berubah oleh kabut"],
+    "akses": "Naik ke Dieng melalui Batur lalu Dieng Kulon; jalan aspal sampai kaki bukit, dilanjutkan setapak.",
+    "tips": "Dieng 12–20 °C pada siang dan 6–10 °C pada malam. Bawa jaket, dan waspadai kabut yang datang cepat.",
+    "sumber": "Wikipedia bahasa Indonesia & data elevasi"
+  },
+  "wisata-0069": {
+    "ringkas": "Gunung Petarangan di Kecamatan Batur, sekitar 1.975 m dpl, bagian dari gugusan vulkanik barat laut Dieng bersama Kawah Timbang dan Kawah Sinila.",
+    "daya": ["Lereng vulkanik dengan hutan dan kebun warga", "Pandangan ke arah kawah dan dataran tinggi Dieng", "Jalur pendakian yang belum dikelola komersial"],
+    "akses": "Naik ke Dieng melalui Batur; jalan aspal sampai desa, selebihnya setapak menanjak.",
+    "tips": "Kawasan ini bekas aktivitas vulkanik. Ikuti arahan warga dan hindari turun ke celah gas di sekitar kawah.",
+    "sumber": "Wikipedia bahasa Indonesia & KML"
+  },
+  "wisata-0034": {
+    "ringkas": "Curug Silanjar di Desa Kalitengah, Kecamatan Purwanegara, pada ketinggian sekitar 250 m — air terjun dataran rendah yang alirannya deras saat musim hujan.",
+    "daya": ["Terjunan di lembah sungai dataran rendah Purwanegara", "Air deras pada musim hujan, menyusut di kemarau", "Suasana pedesaan dan sawah di sekeliling titik masuk"],
+    "akses": "Sekitar 8 km ke timur dari kota ke arah Purwanegara lalu Kalitengah; jalan desa sempit, bagian akhir berjalan kaki.",
+    "tips": "Datang pada musim hujan untuk debit terbaik, tetapi jangan turun ke sungai saat air keruh dan naik.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0070": {
+    "ringkas": "Gunung Rogojembangan di Desa Wanaraja, Kecamatan Wanayasa, setinggi sekitar 2.060 m — bagian dari Pegunungan Serayu Utara di perbatasan Banjarnegara dan Pekalongan. Nama ini merujuk gunung yang sama dengan Argojambangan.",
+    "daya": ["Puncak sekitar 2.060 m dengan pandangan ke dataran tinggi Wanayasa dan laut awan pagi", "Jalur pendakian menembus hutan dan kebun sayur warga", "Gunung non-vulkanik, jalurnya berupa punggungan panjang"],
+    "akses": "Sekitar 27 km dari kota lewat Banjarmangu menuju Wanayasa lalu Wanaraja; jalan aspal sampai desa, selebihnya setapak menanjak 3–4 jam.",
+    "tips": "Mulai pagi karena jalur panjang. Suhu di atas 10 °C pada malam, bawa jaket dan air minum cukup.",
+    "sumber": "Wikipedia bahasa Indonesia & data elevasi"
+  },
+  "wisata-0071": {
+    "ringkas": "Gunung Taman di Desa Bantar, Kecamatan Wanayasa, pada ketinggian 932 m — bukit hutan di sisi jalan menuju dataran tinggi Wanayasa.",
+    "daya": ["Pandangan ke lembah dan kebun sayur Wanayasa", "Jalur setapak pendek dari sisi desa", "Udara sejuk di bawah 1.000 m"],
+    "akses": "Sekitar 24 km dari kota lewat Banjarmangu ke Wanayasa lalu Bantar; jalan desa menanjak sampai kaki bukit.",
+    "tips": "Cocok untuk pendakian setengah hari. Bawa alas kaki bersol kasar dan bekal air.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0072": {
+    "ringkas": "Hutan lindung di lereng Gunung Petarangan, Desa Batur, pada ketinggian sekitar 1.770 m. Catatan ini dan Taman Nasional Gunung Petarangan menunjuk kawasan yang sama dengan dua penamaan berbeda.",
+    "daya": ["Tegakan hutan pegunungan di lereng Petarangan", "Habitat burung dan satwa kecil dataran tinggi", "Jalur setapak penghubung antar desa di kawasan Dieng"],
+    "akses": "Naik ke Dieng melalui Batur; jalan aspal sampai desa, selebihnya jalur setapak dalam kawasan hutan.",
+    "tips": "Kawasan lindung — tidak untuk berkemah liar atau membuka lahan. Bawa jaket, suhu bisa di bawah 10 °C.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0073": {
+    "ringkas": "Kalianget Mangunan di Desa Kalibening, ketinggian sekitar 1.016 m — aliran sungai di dataran tinggi Kalibening yang dipakai warga sebagai tempat rekreasi air.",
+    "daya": ["Aliran sungai berbatu di lembah dataran tinggi", "Pemandangan kebun dan sawah di kanan-kiri aliran", "Titik kumpul warga untuk kegiatan desa"],
+    "akses": "Ke timur laut dari kota menuju Kalibening; jalan kabupaten beraspal, dilanjutkan jalan desa ke tepi sungai.",
+    "tips": "Air sungai naik cepat saat hujan di hulu. Jangan berenang kalau air mulai keruh.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0074": {
+    "ringkas": "Karanggemantung Stone Park di Desa Kebutuhjurang, Kecamatan Pagedongan, pada 391 m — taman batu dari bongkahan batuan andesit yang disusun warga menjadi area rekreasi.",
+    "daya": ["Bongkahan batu besar yang jadi latar berfoto", "Area terbuka untuk keluarga di bawah 400 m", "Berdekatan dengan Curug Sirongge dan Bumi Perkemahan Pagedongan"],
+    "akses": "Sekitar 7 km ke selatan dari kota lewat Twelagiri menuju Pagedongan lalu Kebutuhjurang; jalan desa beraspal sempit.",
+    "tips": "Batu bisa panas pada siang hari. Datang pagi atau sore, dan awasi anak di antara bongkahan.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0075": {
+    "ringkas": "Kawah Banteng di Desa Bakal, Kecamatan Batur, pada ketinggian 2.089 m — kawah kecil di dataran tinggi Dieng yang masih mengeluarkan uap dari celah tanah.",
+    "daya": ["Celah uap dan batuan vulkanik berwarna khas Dieng", "Bentang dataran tinggi 2.000 m ke arah kompleks kawah", "Jalur yang masih sepi dibanding Kawah Sikidang"],
+    "akses": "Naik ke Dieng melalui Batur lalu Bakal; jalan aspal sampai desa, selebihnya setapak menuju bibir kawah.",
+    "tips": "Uap kawah mengandung gas. Jangan menunduk terlalu lama di celah uap, dan jangan masuk sendirian.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0076": {
+    "ringkas": "Kawah Candradimuka di Desa Pekasiran, Kecamatan Batur, pada 1.910 m — kawah aktif Dieng dengan dinding tebing tinggi dan air kawah yang warnanya berubah-ubah. Namanya dipinjam dari kawah tempat Bima dimandikan dalam pewayangan.",
+    "daya": ["Air kawah yang berubah warna dari hijau ke kecokelatan", "Dinding tebing tinggi di sekeliling kawah", "Bisa mendekat sampai bibir kawah lewat jalur batuan"],
+    "fasilitas": ["Jalur setapak dan pegangan di bagian curam", "Area parkir di tepi jalan Dieng"],
+    "akses": "Naik ke Dieng melalui Batur lalu Pekasiran; berada di jalur kawah Dieng, jalan aspal sampai titik parkir.",
+    "tips": "Jalurnya berbatu dan licin setelah hujan. Pakai sepatu bersol kuat, dan jangan melewati batas pengaman di bibir kawah.",
+    "sumber": "Wikipedia bahasa Indonesia"
+  },
+  "wisata-0077": {
+    "ringkas": "Kawah Sikendang di Desa Pekasiran, Kecamatan Batur, pada 1.884 m — kawah Dieng berskala kecil dengan hamparan tanah beruap dan batuan belerang.",
+    "daya": ["Hamparan tanah beruap dengan endapan belerang", "Pandangan ke lembah dan kebun kentang Pekasiran", "Jalur singkat dari tepi jalan, cocok untuk kunjungan pendek"],
+    "akses": "Naik ke Dieng melalui Batur lalu Pekasiran; kawah berada tak jauh dari jalur utama, dilanjutkan setapak pendek.",
+    "tips": "Bau belerang menyengat dan uapnya panas. Jangan berdiri tepat di atas celah uap, dan jangan berlama-lama bila sesak napas.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0078": {
+    "ringkas": "Kawah Sikidang di kawasan Dieng, pada ketinggian 2.038 m — kawah paling mudah dijangkau dan paling ramai dikunjungi, dengan hamparan celah gas sekitar 4 hektar. Namanya dari kata kidang, karena kawahnya dulu berpindah-pindah seperti kijang melompat.",
+    "daya": ["Hamparan celah gas aktif yang bisa dilihat dari dekat lewat jalur beton", "Kubangan air kawah berlumpur kelabu yang terus mendidih", "Paling mudah diakses di antara kawah-kawah Dieng"],
+    "fasilitas": ["Jalur beton dan pagar pengaman", "Area parkir", "Warung dan penjual oleh-oleh", "Toilet"],
+    "akses": "Naik ke Dieng melalui Batur; berada di jalur wisata utama Dieng, jalan aspal sampai area parkir.",
+    "tips": "Datang pagi sebelum rombongan bus. Gas belerang bisa memicu sesak — bagi yang punya gangguan pernapasan sebaiknya tidak turun ke dasar kawah.",
+    "sumber": "Wikipedia bahasa Indonesia"
+  },
+  "wisata-0079": {
+    "ringkas": "Kawah Sikidang, pencatatan kedua untuk destinasi yang sama dengan entri Kawah Sikidang lainnya — kawah aktif berketinggian 2.038 m dengan hamparan celah gas di kawasan Dieng.",
+    "daya": ["Celah gas aktif dan kubangan air kawah berlumpur", "Jalur beton berpagar menuju bibir kawah", "Deretan warung dan penjual hasil bumi Dieng"],
+    "fasilitas": ["Jalur beton dan pagar pengaman", "Area parkir", "Warung", "Toilet"],
+    "akses": "Naik ke Dieng melalui Batur; jalan aspal sampai area parkir, dilanjutkan jalur beton.",
+    "tips": "Satu lokasi dengan entri Sikidang lainnya — pilih salah satu, jangan mengira ini dua kawah berbeda.",
+    "sumber": "Wikipedia bahasa Indonesia"
+  },
+  "wisata-0080": {
+    "ringkas": "Kawah Sileri di Desa Kepakisan, Kecamatan Batur, pada 1.914 m — kawah terlebar dan paling aktif di Dieng, dengan asap putih yang hampir tidak pernah berhenti.",
+    "daya": ["Kawah terlebar di kompleks Dieng dengan asap putih terus-menerus", "Danau kawah yang berwarna kehijauan saat cuaca terang", "Pemandangan dataran tinggi ke arah Kepakisan dan Batur"],
+    "akses": "Naik ke Dieng melalui Batur lalu Kepakisan; jalan aspal sampai dekat kawah, dilanjutkan setapak menanjak.",
+    "tips": "Kawah paling aktif — jangan turun ke dasar. Ikuti arahan petugas bila status aktivitas dinaikkan.",
+    "sumber": "Wikipedia bahasa Indonesia"
+  },
+  "wisata-0081": {
+    "ringkas": "Kawah Sinila di utara Batur, Desa Pekasiran, ketinggian 1.852 m — kawah berdanau kecil di cekungan yang menjadi saksi letusan 20 Februari 1979, ketika gas beracun menewaskan ratusan warga yang mengungsi.",
+    "daya": ["Danau kecil di cekungan kawah", "Situs peringatan peristiwa letusan 1979", "Bentang vulkanik antara Batur dan Pekasiran"],
+    "akses": "Naik ke Dieng melalui Batur; berada di sisi utara jalur, jalan aspal sampai titik parkir lalu setapak.",
+    "tips": "Ini kawasan bekas bencana gas. Tetap di jalur, jangan turun ke cekungan, dan segera menjauh bila tercium bau menyengat.",
+    "sumber": "Wikipedia bahasa Indonesia"
+  },
+  "wisata-0082": {
+    "ringkas": "Kawah Timbang di Desa Sumberejo, Kecamatan Batur, pada 1.763 m — bagian dari sistem vulkanik Butak–Petarangan yang menyemburkan gas karbon dioksida dan menjadi salah satu sumber korban jiwa pada peristiwa 1979.",
+    "daya": ["Celah gas karbon dioksida tanpa warna dan tanpa bau", "Lereng vulkanik Petarangan dengan kebun warga", "Catatan sejarah letusan 1979 dan aktivitas susulan 2011"],
+    "akses": "Naik ke Dieng melalui Batur lalu Sumberejo; jalan aspal sampai desa, selebihnya setapak ke arah celah gas.",
+    "tips": "Gas CO₂ tidak terlihat dan tidak berbau — jangan masuk ke cekungan tanpa pemandu. Warga pernah mengungsi dari Dusun Simbar dan Serang saat aktivitas naik.",
+    "sumber": "Wikipedia bahasa Indonesia"
+  },
+  "wisata-0083": {
+    "ringkas": "Kebun Teh Kertosari di Desa Kertosari, Kecamatan Kalibening, pada ketinggian 1.270 m — hamparan tanaman teh di dataran tinggi timur Banjarnegara.",
+    "daya": ["Barisan tanaman teh di lereng bukit", "Udara sejuk dan jalur jalan di antara petak kebun", "Pemandangan dataran tinggi Kalibening dari sisi kebun"],
+    "akses": "Ke timur laut dari kota menuju Kalibening lalu Kertosari; jalan kabupaten beraspal sampai tepi kebun.",
+    "tips": "Kebun adalah lahan produksi — minta izin sebelum masuk petak. Pagi hari kabut sering turun dan jarak pandang pendek.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0084": {
+    "ringkas": "Kewali Hills di Desa Kebondalem, Kecamatan Bawang, pada 414 m — bukit terbuka di atas lembah Serayu, tepat di sisi barat daya Waduk Jenderal Soedirman.",
+    "daya": ["Pandangan ke Waduk Jenderal Soedirman dan perbukitan Bawang", "Titik matahari terbenam di atas genangan waduk", "Bukit rendah yang bisa dicapai kendaraan sampai atas"],
+    "akses": "Ke barat dari kota menuju Bawang lalu Kebondalem; jalan desa menanjak dan menyempit di bagian akhir.",
+    "tips": "Sore hari paling baik untuk matahari terbenam. Bawa jaket tipis karena angin di atas bukit cukup kuat.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0102": {
+    "ringkas": "Panorama Igir Lempuyang, dikenal juga sebagai PILEM, di Desa Jalatunda, Kecamatan Mandiraja, pada 266 m — gardu pandang di punggung bukit menghadap hamparan sawah Mandiraja.",
+    "daya": ["Hamparan sawah Mandiraja dilihat dari punggung bukit", "Matahari terbit dengan latar pegunungan di timur", "Gardu pandang dan spot foto di sisi bukit"],
+    "akses": "Ke tenggara dari kota menuju Mandiraja lalu Jalatunda; jalan desa sempit dan menanjak, kendaraan roda dua lebih aman.",
+    "tips": "Datang sebelum pukul 06.00 untuk matahari terbit. Bawa lampu karena jalur naik belum berteras lampu.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0103": {
+    "ringkas": "Pasir Putih Cingik di Desa Petir, Kecamatan Purwanegara, pada 434 m — hamparan pasir dan batuan ringan di tepi aliran sungai yang sering dipakai warga untuk bermain air.",
+    "daya": ["Hamparan pasir di tepi aliran sungai", "Air dangkal untuk bermain anak-anak", "Pepohonan rindang di sisi sungai"],
+    "akses": "Ke timur dari kota menuju Purwanegara lalu Petir; jalan desa sempit, dilanjutkan berjalan kaki ke tepi sungai.",
+    "tips": "Aliran bisa naik cepat setelah hujan di hulu. Awasi anak-anak dan jangan masuk ke bagian aliran yang dalam.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0111": {
+    "ringkas": "Puncak Gunung Midangan pada ketinggian 1.017 m — puncak di perbukitan Banjarnegara yang belum tercatat desanya pada data asal, sehingga informasi rincinya masih terbatas.",
+    "daya": ["Puncak di ketinggian sekitar 1.000 m dengan pandangan ke perbukitan", "Vegetasi hutan sekunder di sepanjang punggungan", "Jalur yang masih jarang dilalui pendaki"],
+    "akses": "Lokasi belum tercatat desa dan kecamatannya pada data asal. Konfirmasi titik awal pendakian ke warga atau pokdarwis setempat sebelum berangkat.",
+    "tips": "Karena jalurnya belum terdata, sebaiknya mendaki bersama pemandu lokal dan tidak sendirian.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0114": {
+    "ringkas": "Sendang Sipandu Bitingan di Desa Karangtengah, Kecamatan Batur, pada 1.854 m — kolam rendam air hangat alami di dataran tinggi Dieng.",
+    "daya": ["Kolam rendam air hangat alami", "Udara Dieng yang dingin, cocok berlama-lama berendam", "Pemandangan kebun sayur di sekeliling sendang"],
+    "fasilitas": ["Kolam rendam", "Ruang ganti sederhana"],
+    "akses": "Naik ke Dieng melalui Batur lalu Karangtengah; jalan aspal sampai desa, dilanjutkan jalan setapak pendek.",
+    "tips": "Bawa handuk dan pakaian ganti. Setelah berendam, jaket wajib karena suhu udara langsung terasa menusuk.",
+    "sumber": "KML"
+  },
+  "wisata-0119": {
+    "ringkas": "Kawasan Taman Nasional Gunung Petarangan di Desa Batur, ketinggian sekitar 1.769 m. Catatan ini menunjuk kawasan yang sama dengan Hutan Lindung Gunung Petarangan.",
+    "daya": ["Hutan pegunungan di lereng Petarangan", "Jalur penelusuran hutan untuk pengamatan burung", "Pemandangan dataran tinggi Dieng dari punggungan"],
+    "akses": "Naik ke Dieng melalui Batur; jalan aspal sampai desa, selebihnya jalur setapak dalam kawasan.",
+    "tips": "Kawasan konservasi — hanya untuk penelusuran, tidak untuk memetik atau memindahkan apa pun dari hutan.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0121": {
+    "ringkas": "Tampomas Banjarnegara di Desa Watuurip, Kecamatan Bawang, pada 281 m — bukit dan mata air di sisi timur Waduk Jenderal Soedirman. Ini bukan Gunung Tampomas di Sumedang, melainkan spot lokal Bawang.",
+    "daya": ["Pandangan ke genangan Waduk Jenderal Soedirman", "Mata air dan kolam di kaki bukit", "Suasana desa Bawang yang masih tenang"],
+    "akses": "Ke barat dari kota menuju Bawang lalu Watuurip; jalan desa beraspal sampai dekat lokasi.",
+    "tips": "Kunjungi bersamaan dengan Rest Area Gili Lori atau Kewali Hills, jaraknya berdekatan.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0122": {
+    "ringkas": "Telaga Balai Kambang di Desa Dieng Kulon, ketinggian 2.069 m — salah satu telaga vulkanik di dataran tinggi Dieng yang airnya tenang dan sering tertutup kabut.",
+    "daya": ["Permukaan telaga tenang dengan latar perbukitan gundul", "Kabut pagi yang membuat suasana berubah cepat", "Area terbuka di ketinggian 2.000 m untuk berjalan santai"],
+    "akses": "Naik ke Dieng melalui Batur lalu Dieng Kulon; jalan aspal sampai desa, selebihnya jalan setapak ke tepi telaga.",
+    "tips": "Suhu siang 12–20 °C dan malam 6–10 °C. Bawa jaket dan alas kaki tahan lumpur karena tepi telaga berawa.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0123": {
+    "ringkas": "Telaga Merdada di Desa Karangtengah, Kecamatan Batur, pada ketinggian sekitar 2.045 m — telaga terluas di Dieng dengan luas sekitar 25 hektar, terletak di antara Bukit Pangonan dan Bukit Semurup.",
+    "daya": ["Telaga seluas sekitar 25 hektar dengan latar dua bukit", "Perahu dan area tepi air untuk rekreasi keluarga", "Hamparan kebun sayur warga di sekeliling telaga"],
+    "fasilitas": ["Area parkir", "Warung", "Perahu di tepi telaga"],
+    "akses": "Naik ke Dieng melalui Batur lalu Karangtengah; jalan aspal sampai tepi telaga.",
+    "tips": "Bawa jaket — angin di atas telaga dingin. Pagi hari permukaan air paling tenang untuk foto.",
+    "sumber": "Wikipedia bahasa Indonesia"
+  },
+  "wisata-0124": {
+    "ringkas": "Telaga Sewiwi di Desa Kepakisan, Kecamatan Batur, pada 1.892 m — telaga kecil di dataran tinggi Dieng yang dikelilingi padang rumput dan kebun warga.",
+    "daya": ["Telaga kecil dengan padang rumput di sekelilingnya", "Suasana tenang karena belum sebesar Merdada dikunjungi", "Pemandangan perbukitan Dieng dari tepi air"],
+    "akses": "Naik ke Dieng melalui Batur lalu Kepakisan; jalan aspal sampai desa, dilanjutkan setapak ke telaga.",
+    "tips": "Tepi telaga berlumpur setelah hujan. Pakai sepatu yang boleh kotor dan bawa jaket.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0129": {
+    "ringkas": "Wana Wisata Telaga Dringo di Desa Pekasiran, Kecamatan Batur, pada 2.038 m — telaga rawa di dalam kawasan hutan lindung yang dikelola Perhutani sebagai tempat wisata dan bumi perkemahan.",
+    "daya": ["Telaga rawa di dalam hutan lindung dataran tinggi", "Area perkemahan dengan udara Dieng", "Jalur penelusuran hutan di sekeliling telaga"],
+    "fasilitas": ["Area perkemahan", "Jalur setapak", "Area parkir"],
+    "akses": "Naik ke Dieng melalui Batur lalu Pekasiran; jalan aspal sampai pintu kawasan, dilanjutkan setapak.",
+    "tips": "Suhu malam bisa mendekati 0 °C pada Juli–Agustus. Bawa kantong tidur dan tenda yang benar-benar tahan angin.",
+    "sumber": "KML"
+  },
+  "wisata-0130": {
+    "ringkas": "Watu Desel di Desa Pesangkalan, Kecamatan Pagedongan, pada 566 m — formasi batu besar di aliran sungai yang jadi tempat bermain dan berfoto warga.",
+    "daya": ["Bongkahan batuan besar di tengah aliran sungai", "Air jernih di sela bebatuan", "Berdekatan dengan Curug Pletuk dan Cagar Alam Pringamba"],
+    "akses": "Sekitar 7 km ke selatan dari kota lewat Twelagiri menuju Pagedongan lalu Pesangkalan; jalan desa menanjak.",
+    "tips": "Batu di tepi air licin. Jangan melompat antar batu saat aliran deras.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0019": {
+    "ringkas": "Candi Arjuna di Desa Dieng Kulon, ketinggian 2.061 m — candi tertua di kompleks percandian Arjuna dan yang paling utuh, dari abad ke-8 masa Dinasti Sanjaya. Kompleksnya juga memuat Candi Semar, Srikandi, Puntadewa, dan Sembadra.",
+    "daya": ["Candi Hindu abad ke-8 yang masih berdiri utuh", "Satu kompleks dengan Candi Semar, Srikandi, Puntadewa, dan Sembadra", "Latar pegunungan Dieng dan panggung Dieng Culture Festival"],
+    "fasilitas": ["Area parkir", "Jalur masuk berpaving", "Papan informasi cagar budaya", "Toilet"],
+    "akses": "Naik ke Dieng melalui Batur lalu Dieng Kulon; kompleks candi berada tepat di tepi jalan utama Dieng.",
+    "tips": "Jangan memanjat struktur candi — ini cagar budaya. Datang pagi untuk cahaya terbaik dan sebelum rombongan bus.",
+    "sumber": "Wikipedia bahasa Indonesia"
+  },
+  "wisata-0020": {
+    "ringkas": "Candi Dwarawati di Desa Dieng Kulon, ketinggian 2.101 m — bagian dari gugusan percandian Dieng, didirikan pada masa yang sama dengan candi-candi lain di dataran tinggi ini. Nama pada data asal memuat karakter yang rusak, sehingga tertulis sebagai Dwarawati.",
+    "daya": ["Candi batu andesit di kawasan percandian Dieng", "Berada dalam jangkauan jalan kaki dari kompleks Arjuna", "Latar dataran tinggi 2.000 m yang berkabut pagi"],
+    "fasilitas": ["Jalur setapak antar candi", "Area parkir di jalur utama Dieng"],
+    "akses": "Naik ke Dieng melalui Batur lalu Dieng Kulon; berjalan kaki dari kompleks Arjuna mengikuti jalur candi.",
+    "tips": "Batu andesit licin setelah hujan. Pakai sepatu bersol kasar dan jangan menyentuh relief dengan tangan basah.",
+    "sumber": "KML & Wikipedia bahasa Indonesia"
+  },
+  "wisata-0021": {
+    "ringkas": "Candi Gatotkaca di Desa Dieng Kulon, ketinggian 2.091 m — candi berlatar Hindu Siwa di sebelah barat kompleks Arjuna, berhadapan dengan Museum Kailasa. Dibangun sekitar akhir abad ke-8 hingga awal abad ke-9 dan dipugar BPCB Jawa Tengah pada 1979.",
+    "daya": ["Candi Siwa dari akhir abad ke-8 sampai awal abad ke-9", "Berhadapan langsung dengan Museum Kailasa", "Struktur batu andesit yang sudah dipugar dan mudah dibaca bentuknya"],
+    "fasilitas": ["Area parkir", "Papan informasi cagar budaya"],
+    "akses": "Naik ke Dieng melalui Batur lalu Dieng Kulon; berada di tepi jalur utama Dieng, seberang Museum Kailasa.",
+    "tips": "Gabungkan dengan Museum Kailasa dan Candi Arjuna dalam satu kali jalan kaki. Bawa jaket, pagi di sini sangat dingin.",
+    "sumber": "Wikipedia bahasa Indonesia"
+  },
+  "wisata-0041": {
+    "ringkas": "D'Qiano Hot Spring Waterpark and Hotel di Desa Kepakisan, Kecamatan Batur, pada 1.874 m — kolam air panas dan waterpark buatan di dataran tinggi Dieng, lengkap dengan penginapan.",
+    "daya": ["Kolam air panas dan kolam bermain anak", "Berenang di udara dingin Dieng", "Penginapan di lokasi yang sama"],
+    "fasilitas": ["Kolam air panas", "Waterpark anak", "Penginapan", "Area parkir", "Toilet dan ruang ganti"],
+    "akses": "Naik ke Dieng melalui Batur lalu Kepakisan; jalan aspal sampai depan lokasi.",
+    "tips": "Bawa pakaian renang dan handuk. Setelah keluar kolam, jaket langsung diperlukan.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0061": {
+    "ringkas": "Gubug Tani Kampung Gagot di Desa Kutawuluh, Kecamatan Purwanegara, pada 185 m — warung dan saung di tengah sawah yang menyajikan masakan desa dengan pemandangan pesawahan.",
+    "daya": ["Saung di tengah hamparan sawah", "Masakan desa dan hasil bumi setempat", "Suasana kampung yang masih sepi dari kendaraan"],
+    "fasilitas": ["Saung dan meja makan", "Area parkir"],
+    "akses": "Ke timur dari kota menuju Purwanegara lalu Kutawuluh; jalan desa sempit, kendaraan roda dua lebih leluasa.",
+    "tips": "Cocok untuk makan siang. Datang siang hari saat sawah terang, bukan sore ketika sudah teduh.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0085": {
+    "ringkas": "Kolam Renang & Wisata Air Cangkring di Desa Prigi, Kecamatan Sigaluh, pada 362 m — kolam renang keluarga dengan area bermain air di bawah perbukitan Sigaluh.",
+    "daya": ["Kolam renang dewasa dan kolam anak", "Area bermain air untuk keluarga", "Pemandangan perbukitan Sigaluh di sekeliling"],
+    "fasilitas": ["Kolam renang", "Kolam anak", "Toilet dan ruang ganti", "Area parkir", "Warung"],
+    "akses": "Ke timur dari kota menuju Sigaluh lalu Prigi; jalan kabupaten beraspal sampai depan lokasi.",
+    "tips": "Bawa pakaian renang sendiri. Kolam paling ramai akhir pekan dan hari libur sekolah.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0086": {
+    "ringkas": "Kolam Renang Tirta Teja di Desa Paweden, Kecamatan Karangkobar, pada 754 m — kolam renang di dataran tinggi Karangkobar dengan air pegunungan yang dingin.",
+    "daya": ["Kolam renang dengan air dingin pegunungan", "Udara sejuk di ketinggian 754 m", "Pemandangan bukit Karangkobar di sekeliling"],
+    "fasilitas": ["Kolam renang", "Toilet dan ruang ganti", "Area parkir"],
+    "akses": "Ke barat laut dari kota menuju Karangkobar lalu Paweden; jalan kabupaten beraspal, bagian akhir jalan desa.",
+    "tips": "Airnya dingin bahkan pada siang hari. Bawa handuk dan jaket untuk setelah berenang.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0087": {
+    "ringkas": "Kolam Renang Umah Sawah Kalisengge di Desa Gumelem Wetan, Kecamatan Susukan, pada 84 m — kolam dan area air di tengah sawah dataran rendah, titik terendah di daftar destinasi ini.",
+    "daya": ["Kolam renang dengan latar sawah", "Suasana pedesaan dataran rendah yang hangat", "Berada di kawasan Desa Gumelem Wetan yang dikenal sebagai desa wisata"],
+    "fasilitas": ["Kolam renang", "Toilet dan ruang ganti", "Area parkir"],
+    "akses": "Ke tenggara dari kota menuju Susukan lalu Gumelem Wetan; jalan desa beraspal sempit.",
+    "tips": "Bawa pakaian renang dan pelindung matahari — di ketinggian 84 m panasnya jauh lebih terasa daripada di Dieng.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0088": {
+    "ringkas": "KOLASKA (Kolam Asmara Kalilunjar) di Desa Kalilunjar, Kecamatan Banjarmangu, pada 614 m — kolam rekreasi keluarga dengan nama yang dipakai sebagai merek dagang lokal.",
+    "daya": ["Kolam rekreasi untuk keluarga", "Latar perbukitan Banjarmangu", "Berdekatan dengan Tikako Caffe di desa yang sama"],
+    "fasilitas": ["Kolam", "Toilet dan ruang ganti", "Area parkir", "Warung"],
+    "akses": "Ke barat laut dari kota menuju Banjarmangu lalu Kalilunjar; jalan desa beraspal.",
+    "tips": "Datang pagi supaya air masih bersih dan belum ramai. Bawa pakaian renang sendiri.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0089": {
+    "ringkas": "Lapangan Tembak Baru di Desa Kebutuhjurang, Kecamatan Pagedongan, pada 421 m — lapangan tembak di lembah Pagedongan yang dipakai untuk latihan menembak.",
+    "daya": ["Lapangan tembak dengan jalur dan papan sasaran", "Lokasi tenang di lembah Pagedongan", "Berdekatan dengan Karanggemantung Stone Park dan Curug Sirongge"],
+    "akses": "Sekitar 7 km ke selatan dari kota lewat Twelagiri menuju Pagedongan lalu Kebutuhjurang; jalan desa menanjak.",
+    "tips": "Bukan tempat wisata umum — pastikan ada kegiatan atau izin resmi sebelum masuk ke area tembak.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0090": {
+    "ringkas": "Lawe Camp Area di Desa Kendaga, Kecamatan Banjarmangu, pada 739 m — bumi perkemahan di kaki Gunung Lawe yang dikelola warga desa.",
+    "daya": ["Bumi perkemahan di kaki Gunung Lawe", "Titik awal pendakian Gunung Lawe", "Pemandangan Kota Banjarnegara dan Waduk Jenderal Soedirman dari sisi atas"],
+    "fasilitas": ["Area perkemahan", "Sumber air", "Area parkir"],
+    "akses": "Ke barat laut dari kota menuju Banjarmangu lalu Kendaga; jalan desa beraspal sampai area kemah.",
+    "tips": "Bawa tenda dan kantong tidur sendiri. Malam di sini dingin dan berangin, sediakan alas tidur tambahan.",
+    "sumber": "Wikipedia bahasa Indonesia & KML"
+  },
+  "wisata-0100": {
+    "ringkas": "Museum Kailasa di Desa Dieng Kulon, ketinggian 2.091 m — museum arkeologi di kompleks percandian Dieng yang menyimpan koleksi arkeologi, warisan budaya, flora-fauna, dan film dokumenter. Namanya dari Gunung Kailasa, tempat tinggal para dewa dalam kepercayaan Hindu.",
+    "daya": ["Koleksi arkeologi dan warisan budaya Dieng dalam empat bangunan", "Penjelasan sejarah letusan Dieng Purba dan kepercayaan masyarakat Dieng", "Koleksi flora-fauna dan ruang pemutaran film", "Berhadapan langsung dengan Candi Gatotkaca"],
+    "fasilitas": ["Ruang pamer", "Ruang pemutaran film", "Toilet", "Area parkir"],
+    "akses": "Naik ke Dieng melalui Batur lalu Dieng Kulon; berada di tepi jalur utama Dieng, seberang Candi Gatotkaca.",
+    "tips": "Masuk museum dulu sebelum menjelajah candi dan kawah — penjelasannya membuat sisa kunjungan lebih masuk akal.",
+    "sumber": "Wikipedia bahasa Indonesia"
+  },
+  "wisata-0105": {
+    "ringkas": "Pemandian Air Hangat Segar Asri di Desa Karangtengah, Kecamatan Batur, pada 1.888 m — kolam rendam air hangat sederhana di dataran tinggi Dieng.",
+    "daya": ["Kolam rendam air hangat alami", "Udara dingin Dieng di luar kolam", "Pemandangan kebun sayur Karangtengah"],
+    "fasilitas": ["Kolam rendam", "Ruang ganti sederhana"],
+    "akses": "Naik ke Dieng melalui Batur lalu Karangtengah; jalan aspal sampai desa, dilanjutkan setapak pendek.",
+    "tips": "Bawa handuk dan pakaian ganti. Berendam paling nyaman sore hari saat udara mulai turun.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0106": {
+    "ringkas": "Pemandian Air Panas Tempuran II di Desa Tempuran, Kecamatan Wanayasa, pada 1.156 m — kolam air panas di lereng dataran tinggi Wanayasa, saudara dari pemandian Kalianget di desa yang sama.",
+    "daya": ["Kolam air panas alami", "Berada di dataran tinggi Wanayasa yang sejuk", "Berdekatan dengan Pemandian Kalianget Tempuran"],
+    "fasilitas": ["Kolam air panas", "Ruang ganti", "Area parkir"],
+    "akses": "Sekitar 24 km dari kota lewat Banjarmangu menuju Wanayasa lalu Tempuran; jalan aspal sampai desa.",
+    "tips": "Bawa handuk. Setelah berendam, jaket diperlukan karena udara Wanayasa langsung terasa dingin.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0107": {
+    "ringkas": "Pemandian Kali Onggok di Desa Adipasir, Kecamatan Rakit, pada 144 m — pemandian air tawar di aliran sungai dataran rendah, dipakai warga untuk mandi dan bermain air.",
+    "daya": ["Aliran sungai berbatu untuk mandi dan bermain air", "Suasana pedesaan dataran rendah Rakit", "Air jernih pada musim kemarau"],
+    "akses": "Ke selatan dari kota menuju Rakit lalu Adipasir; jalan desa sempit, dilanjutkan berjalan kaki.",
+    "tips": "Aliran naik cepat saat hujan di hulu. Jangan berenang kalau air mulai keruh dan berarus.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0108": {
+    "ringkas": "Pemandian Kalianget Tempuran di Desa Tempuran, Kecamatan Wanayasa, pada 1.131 m — pemandian air panas di tepi aliran sungai dataran tinggi Wanayasa.",
+    "daya": ["Air panas alami yang mengalir ke kolam", "Lereng kebun sayur Wanayasa di sekeliling", "Berdekatan dengan Pemandian Air Panas Tempuran II"],
+    "fasilitas": ["Kolam air panas", "Ruang ganti", "Area parkir", "Warung"],
+    "akses": "Sekitar 24 km dari kota lewat Banjarmangu menuju Wanayasa lalu Tempuran; jalan aspal sampai lokasi.",
+    "tips": "Bawa handuk dan pakaian ganti. Datang sore hari saat udara mulai dingin.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0110": {
+    "ringkas": "PUKAS atau Punthuk Kasmaran di Desa Kasmaran, Kecamatan Pagentan, pada 1.083 m — bukit pandang di dataran tinggi Pagentan yang dikelola warga desa.",
+    "daya": ["Pandangan ke hamparan kebun dan perbukitan Pagentan", "Matahari terbit dari sisi timur punggungan", "Gardu pandang dan spot foto di puncak bukit"],
+    "akses": "Ke timur dari kota menuju Pagentan lalu Kasmaran; jalan desa menanjak, roda dua lebih aman di bagian akhir.",
+    "tips": "Datang pagi untuk matahari terbit. Bawa jaket, angin di puncak cukup kencang.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0112": {
+    "ringkas": "Rafting Serayu Start Point di Desa Bojanegara, Kecamatan Sigaluh, pada 393 m — titik awal arung jeram Sungai Serayu, salah satu arus jeram paling dikenal di Jawa Tengah.",
+    "daya": ["Titik awal arung jeram Sungai Serayu", "Jeram kelas II–III yang cocok untuk pemula sampai menengah", "Latar lembah Serayu dan perbukitan Sigaluh"],
+    "fasilitas": ["Titik kumpul dan perlengkapan arung jeram", "Pemandu", "Toilet", "Area parkir"],
+    "akses": "Ke timur dari kota menuju Sigaluh lalu Bojanegara; jalan kabupaten beraspal sampai titik awal.",
+    "tips": "Pakai pakaian cepat kering dan sandal karet. Barang bawaan titipkan di kendaraan — tidak ada yang aman di perahu.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0113": {
+    "ringkas": "Rest Area Gili Lori di Desa Blambangan, Kecamatan Bawang, pada 243 m — tempat istirahat di tepi jalan utama yang menghadap Waduk Jenderal Soedirman.",
+    "daya": ["Pandangan ke Waduk Jenderal Soedirman dan Bukit Kewali", "Tempat istirahat dengan warung dan saung", "Titik foto matahari terbenam di atas genangan waduk"],
+    "fasilitas": ["Warung dan saung", "Toilet", "Area parkir luas", "Musala"],
+    "akses": "Ke barat dari kota menuju Bawang lalu Blambangan; berada di tepi jalur utama, jalan aspal lebar.",
+    "tips": "Berhenti sore hari untuk matahari terbenam. Cocok jadi jeda perjalanan ke arah Wonosobo atau Pekalongan.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0117": {
+    "ringkas": "Surya Yudha Park di Desa Rejasa, Kecamatan Madukara, pada 270 m — taman rekreasi keluarga dengan wahana air dan area bermain, salah satu taman terbesar di Banjarnegara.",
+    "daya": ["Wahana air dan kolam renang", "Area bermain keluarga dan taman terbuka", "Lokasi di jalur utama Banjarnegara–Wonosobo"],
+    "fasilitas": ["Kolam renang dan wahana air", "Area bermain", "Toilet dan ruang ganti", "Area parkir luas", "Warung dan kantin", "Musala"],
+    "akses": "Ke timur dari kota menuju Madukara lalu Rejasa; berada di tepi jalur utama, jalan aspal lebar dan mudah dijangkau.",
+    "tips": "Bawa pakaian renang dan baju ganti. Hari libur ramai — datang saat gerbang baru dibuka.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0118": {
+    "ringkas": "Surya Yudha Park 2 di Kelurahan Kuta Banjarnegara, Kecamatan Banjarnegara, pada 266 m — unit kedua taman rekreasi Surya Yudha yang berada di dalam kota.",
+    "daya": ["Wahana rekreasi keluarga di dalam kota", "Mudah dicapai tanpa keluar kota", "Berdekatan dengan TRMS Serulingmas di kelurahan yang sama"],
+    "fasilitas": ["Wahana rekreasi", "Area bermain", "Toilet", "Area parkir"],
+    "akses": "Berada di dalam Kota Banjarnegara, Kelurahan Kuta Banjarnegara; jalan aspal kota sampai depan lokasi.",
+    "tips": "Paling praktis kalau menginap di kota. Datang sore hari saat panas berkurang.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0120": {
+    "ringkas": "Taman Wisata Pulas Garden Sipedang di Desa Sipedang, Kecamatan Banjarmangu, pada 520 m — taman bunga dan area rekreasi keluarga di lereng Banjarmangu.",
+    "daya": ["Taman bunga dan spot foto keluarga", "Latar perbukitan Banjarmangu", "Area terbuka untuk piknik"],
+    "fasilitas": ["Taman dan area piknik", "Toilet", "Area parkir", "Warung"],
+    "akses": "Ke barat laut dari kota menuju Banjarmangu lalu Sipedang; jalan desa beraspal menanjak.",
+    "tips": "Bunga paling lebat pada musim hujan. Bawa alas duduk untuk piknik di rumput.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0125": {
+    "ringkas": "The Pikas Artventure Resort di Desa Kutayasa, Kecamatan Madukara, pada 325 m — penginapan bernuansa seni yang juga menjadi operator arung jeram Sungai Serayu.",
+    "daya": ["Arung jeram Sungai Serayu dengan pemandu", "Penginapan bernuansa seni dan alam", "Latar lembah Serayu di Madukara"],
+    "fasilitas": ["Penginapan", "Perlengkapan dan pemandu arung jeram", "Restoran", "Area parkir"],
+    "akses": "Ke timur dari kota menuju Madukara lalu Kutayasa; jalan aspal sampai lokasi.",
+    "tips": "Pesan arung jeram lebih dulu, terutama akhir pekan. Bawa pakaian ganti dan pelindung matahari.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0126": {
+    "ringkas": "Tikako Caffe & Java Culinary di Desa Kalilunjar, Kecamatan Banjarmangu, pada 621 m — kafe dan rumah makan dengan menu masakan Jawa, berlatar perbukitan Banjarmangu.",
+    "daya": ["Masakan Jawa dan kopi", "Pemandangan perbukitan Banjarmangu dari meja", "Suasana tenang jauh dari jalan ramai"],
+    "fasilitas": ["Kafe dan ruang makan", "Area parkir", "Toilet"],
+    "akses": "Ke barat laut dari kota menuju Banjarmangu lalu Kalilunjar; jalan desa beraspal.",
+    "tips": "Cocok untuk makan siang setelah berkunjung ke Gunung Lawe atau KOLASKA di desa yang sama.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0127": {
+    "ringkas": "Toyabira Hot Water Pool di Desa Karangtengah, Kecamatan Batur, pada 1.949 m — kolam rendam air hangat di dataran tinggi Dieng, salah satu dari beberapa pemandian hangat di desa ini.",
+    "daya": ["Kolam rendam air hangat alami", "Udara Dieng yang dingin di luar kolam", "Kebun sayur warga di sekeliling lokasi"],
+    "fasilitas": ["Kolam rendam", "Ruang ganti", "Area parkir"],
+    "akses": "Naik ke Dieng melalui Batur lalu Karangtengah; jalan aspal sampai desa, dilanjutkan setapak pendek.",
+    "tips": "Bawa handuk dan pakaian ganti. Setelah berendam, segera pakai jaket.",
+    "sumber": "KML"
+  },
+  "wisata-0128": {
+    "ringkas": "TRMS Serulingmas Banjarnegara di Kelurahan Kuta Banjarnegara, Kecamatan Banjarnegara, pada 260 m — taman rekreasi dan rekreasi margasatwa Serulingmas, taman hiburan terbesar di kota ini.",
+    "daya": ["Koleksi satwa dan area rekreasi margasatwa", "Wahana permainan keluarga", "Berada di dalam kota dan mudah dijangkau"],
+    "fasilitas": ["Koleksi satwa", "Wahana permainan", "Toilet", "Area parkir luas", "Warung dan kantin", "Musala"],
+    "akses": "Berada di dalam Kota Banjarnegara, Kelurahan Kuta Banjarnegara; jalan aspal kota sampai gerbang.",
+    "tips": "Sedekat apa pun, siapkan setengah hari penuh. Hari libur ramai — datang pagi.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0131": {
+    "ringkas": "Wisata Gupitan di Desa Pandansari, Kecamatan Wanayasa, pada 848 m — area wisata alam dan kebun di lereng Wanayasa yang dikelola warga desa.",
+    "daya": ["Kebun dan area terbuka di lereng Wanayasa", "Pandangan ke lembah dan perbukitan sekitar", "Suasana desa yang masih sepi pengunjung"],
+    "akses": "Sekitar 24 km dari kota lewat Banjarmangu menuju Wanayasa lalu Pandansari; jalan desa menanjak.",
+    "tips": "Bawa bekal dan air minum — warung di sekitar lokasi masih terbatas.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0132": {
+    "ringkas": "Wisata Kota Lama Klampok di Desa Klampok, Kecamatan Purwareja Klampok, pada 57 m — kawasan bekas pusat pemerintahan dan perdagangan lama di dataran rendah, titik terendah di daftar destinasi ini.",
+    "daya": ["Bangunan lama bekas pusat pemerintahan dan perdagangan", "Jejak arsitektur kolonial di kawasan Klampok", "Pasar dan kuliner di sekitar kawasan kota lama"],
+    "akses": "Ke barat dari kota menuju Purwareja Klampok lalu Klampok; jalan kabupaten beraspal lebar.",
+    "tips": "Kawasan ini panas pada siang hari. Datang pagi atau sore, dan hormati rumah warga yang masih dipakai.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0042": {
+    "ringkas": "Desa Babadan di Kecamatan Pagentan, ketinggian 1.108 m — desa di dataran tinggi hulu Sungai Serayu yang membuka diri sebagai desa wisata berbasis pertanian dan alam.",
+    "daya": ["Kehidupan pertanian dataran tinggi yang masih berjalan sehari-hari", "Pemandangan lembah dan perbukitan Pagentan", "Berada di jalur menuju beberapa curug di lereng timur"],
+    "akses": "Ke timur dari kota menuju Pagentan lalu Babadan; jalan kabupaten beraspal, bagian akhir jalan desa menanjak.",
+    "tips": "Desa wisata bukan objek tunggal — sampaikan maksud kunjungan ke perangkat desa agar diarahkan ke warga yang tepat.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0043": {
+    "ringkas": "Desa Blambangan di Kecamatan Bawang, ketinggian 244 m — desa di tepi Waduk Jenderal Soedirman yang menawarkan pandangan waduk dan kehidupan pertanian dataran rendah.",
+    "daya": ["Pandangan ke genangan Waduk Jenderal Soedirman", "Kehidupan desa dan sawah di tepi waduk", "Berdekatan dengan Rest Area Gili Lori"],
+    "akses": "Ke barat dari kota menuju Bawang lalu Blambangan; jalan aspal sampai desa.",
+    "tips": "Sertakan kunjungan ke Rest Area Gili Lori dalam satu perjalanan, jaraknya sangat dekat.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0044": {
+    "ringkas": "Desa Dawuhan di Kecamatan Wanayasa, ketinggian 963 m — desa wisata di dataran tinggi Wanayasa dengan hamparan kebun sayur dan udara sejuk.",
+    "daya": ["Hamparan kebun sayur dataran tinggi", "Udara sejuk dan pemandangan perbukitan", "Kehidupan warga petani yang bisa diamati langsung"],
+    "akses": "Sekitar 24 km dari kota lewat Banjarmangu menuju Wanayasa lalu Dawuhan; jalan aspal menanjak.",
+    "tips": "Bawa jaket. Malam di Wanayasa sangat dingin, dan penginapan di desa jumlahnya terbatas.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0045": {
+    "ringkas": "Desa Depok di Kecamatan Bawang, ketinggian 225 m — desa di dataran rendah tepi waduk yang dikenal karena produk olahan hasil bumi dan kegiatan warga.",
+    "daya": ["Suasana desa dataran rendah di tepi waduk", "Hasil bumi dan olahan warga", "Jalur menuju objek wisata Bawang dan Dieng"],
+    "akses": "Ke barat dari kota menuju Bawang lalu Depok; jalan kabupaten beraspal sampai desa.",
+    "tips": "Cocok untuk kunjungan singkat atau sekadar singgah dalam perjalanan ke Dieng.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0046": {
+    "ringkas": "Desa Dieng Kulon di Kecamatan Batur, ketinggian 2.068 m — salah satu dari dua desa inti dataran tinggi Dieng dan pintu masuk utama wisata Dieng dari sisi Banjarnegara.",
+    "daya": ["Pusat dataran tinggi Dieng dengan kompleks candi dan kawah", "Kehidupan petani kentang dan sayur di ketinggian 2.000 m", "Panggung Dieng Culture Festival dan kegiatan budaya warga"],
+    "fasilitas": ["Penginapan dan homestay", "Warung dan rumah makan", "Area parkir", "Toilet umum"],
+    "akses": "Naik ke Dieng melalui Batur; jalan aspal lebar dan berkelok, sekitar 1 jam dari Kota Banjarnegara.",
+    "tips": "Suhu 12–20 °C siang dan 6–10 °C malam; pada Juli–Agustus bisa mendekati 0 °C. Bawa jaket tebal dan pelindung wajah.",
+    "sumber": "Wikipedia bahasa Indonesia"
+  },
+  "wisata-0047": {
+    "ringkas": "Desa Gentansari di Kecamatan Pagedongan, ketinggian 275 m — desa di lembah Pagedongan yang mengembangkan wisata alam dan budaya berbasis masyarakat.",
+    "daya": ["Alam lembah Pagedongan dengan aliran sungai", "Kesenian dan tradisi warga desa", "Berada dekat dengan jalur curug dan bumi perkemahan Pagedongan"],
+    "akses": "Sekitar 7 km ke selatan dari kota lewat Twelagiri menuju Pagedongan lalu Gentansari; jalan desa sempit.",
+    "tips": "Konfirmasi dulu ke pokdarwis setempat — kegiatan wisata di desa ini bergantung pada kesiapan warga.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0048": {
+    "ringkas": "Desa Giritirta di Kecamatan Pejawaran, ketinggian 1.343 m — desa di dataran tinggi Pejawaran yang menjadi titik awal menuju Curug Genting dan Curug Merawu.",
+    "daya": ["Lereng pertanian dataran tinggi Pejawaran", "Titik awal jalur ke Curug Genting dan Curug Merawu", "Pemandangan lembah Sungai Mrawu"],
+    "akses": "Sekitar 33 km dari kota menuju Pejawaran lalu Giritirta; jalan kabupaten beraspal, jalur ke curug masih setapak.",
+    "tips": "Bawa alas kaki bersol kasar. Jalur ke curug licin dan menurun tajam.",
+    "sumber": "Wikipedia bahasa Indonesia & KML"
+  },
+  "wisata-0049": {
+    "ringkas": "Desa Gumelem Wetan di Kecamatan Susukan, ketinggian 96 m — desa bersejarah di dataran rendah yang dikenal sebagai kampung batik tulis Gumelem.",
+    "daya": ["Batik tulis Gumelem yang masih dikerjakan warga", "Rumah-rumah lama dan jejak permukiman tua", "Berada di dataran rendah dengan suasana kampung yang tenang"],
+    "fasilitas": ["Perajin batik", "Jalur kampung untuk berjalan kaki"],
+    "akses": "Ke tenggara dari kota menuju Susukan lalu Gumelem Wetan; jalan desa beraspal sempit.",
+    "tips": "Kalau ingin melihat proses membatik, datang pada jam kerja dan minta izin dulu ke perajin.",
+    "sumber": "Wikipedia bahasa Indonesia & KML"
+  },
+  "wisata-0050": {
+    "ringkas": "Desa Karangtengah di Kecamatan Batur, ketinggian 1.992 m — desa di dataran tinggi Dieng yang menjadi lokasi Telaga Merdada, Bukit Sipandu, dan beberapa pemandian air hangat.",
+    "daya": ["Telaga Merdada dan Bukit Sipandu berada di desa ini", "Pemandian air hangat dan kolam rendam alami", "Hamparan kebun kentang dan sayur di ketinggian 2.000 m"],
+    "akses": "Naik ke Dieng melalui Batur lalu Karangtengah; jalan aspal sampai telaga dan area pemandian.",
+    "tips": "Satu desa ini bisa menghabiskan sehari penuh. Bawa jaket dan siapkan air minum.",
+    "sumber": "Wikipedia bahasa Indonesia & KML"
+  },
+  "wisata-0051": {
+    "ringkas": "Desa Kasmaran di Kecamatan Pagentan, ketinggian 1.088 m — desa di dataran tinggi Pagentan yang mengembangkan Punthuk Kasmaran sebagai bukit pandang andalan.",
+    "daya": ["Punthuk Kasmaran, bukit pandang di ketinggian 1.088 m", "Kebun dan sawah di lereng Pagentan", "Perbukitan timur Banjarnegara yang masih sepi"],
+    "akses": "Ke timur dari kota menuju Pagentan lalu Kasmaran; jalan desa menanjak, bagian akhir sempit.",
+    "tips": "Datang pagi untuk matahari terbit. Bawa jaket karena angin di bukit cukup kuat.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0052": {
+    "ringkas": "Desa Kutayasa di Kecamatan Madukara, ketinggian 341 m — desa di lembah Sungai Serayu yang menjadi titik awal kegiatan arung jeram di Madukara.",
+    "daya": ["Akses ke arung jeram Sungai Serayu", "Lembah Serayu dengan aliran deras berjeram", "Berdekatan dengan The Pikas Artventure Resort"],
+    "akses": "Ke timur dari kota menuju Madukara lalu Kutayasa; jalan aspal sampai desa.",
+    "tips": "Ini desa lintasan arung jeram, bukan objek tertutup. Ikuti arahan pemandu bila ikut arus.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0053": {
+    "ringkas": "Desa Pagak di Kecamatan Purwareja Klampok, ketinggian 50 m — desa dataran rendah di sisi barat Banjarnegara, salah satu titik terendah di kabupaten ini.",
+    "daya": ["Sawah irigasi dataran rendah yang luas", "Suasana kampung Jawa di jalur Klampok", "Dekat dengan kawasan Kota Lama Klampok"],
+    "akses": "Ke barat dari kota menuju Purwareja Klampok lalu Pagak; jalan kabupaten beraspal.",
+    "tips": "Panas pada siang hari. Kunjungi pagi atau sore, dan gabungkan dengan Kota Lama Klampok.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0054": {
+    "ringkas": "Desa Pegundungan di Kecamatan Pejawaran, ketinggian 1.311 m — desa penghasil kopi Senggani di dataran tinggi Pejawaran, disebut sebagai salah satu kopi terbaik di Indonesia.",
+    "daya": ["Kopi Senggani dari kebun warga di ketinggian 1.300 m", "Kebun kopi dan sayur di lereng Pejawaran", "Udara sejuk pegunungan sepanjang hari"],
+    "akses": "Sekitar 30 km dari kota menuju Pejawaran lalu Pegundungan; jalan kabupaten beraspal, jalur kebun masih setapak.",
+    "tips": "Beli kopi langsung dari warga. Datang saat panen untuk melihat proses petik dan pengolahan.",
+    "sumber": "KML & Wikipedia bahasa Indonesia"
+  },
+  "wisata-0055": {
+    "ringkas": "Desa Pekasiran di Kecamatan Batur, ketinggian 1.774 m — desa di dataran tinggi Dieng yang menjadi lokasi sejumlah kawah, Curug Gaming, dan Wana Wisata Telaga Dringo.",
+    "daya": ["Kawah Candradimuka, Kawah Sinila, dan Wana Wisata Telaga Dringo", "Kebun kentang dan sayur di ketinggian 1.700 m", "Jalur menuju puncak-puncak di sisi barat Dieng"],
+    "akses": "Naik ke Dieng melalui Batur lalu Pekasiran; jalan aspal sampai desa, jalur kawah masih setapak.",
+    "tips": "Beberapa titik di desa ini bercelah gas. Jangan menyimpang dari jalur dan ikuti arahan warga.",
+    "sumber": "Wikipedia bahasa Indonesia & KML"
+  },
+  "wisata-0056": {
+    "ringkas": "Desa Pesangkalan di Kecamatan Pagedongan, ketinggian 512 m — desa di lembah Pagedongan yang memiliki Curug Pletuk, Watu Desel, dan Cagar Alam Pringamba.",
+    "daya": ["Curug Pletuk dengan terjunan sekitar 120 m", "Watu Desel dan Cagar Alam Pringamba", "Jalan masuk berderet pohon pinus dan damar"],
+    "akses": "Sekitar 7 km ke selatan dari kota lewat Twelagiri menuju Pagedongan lalu Pesangkalan; jalan desa menanjak.",
+    "tips": "Satu desa memuat tiga destinasi. Siapkan tenaga untuk tangga dan jalur menurun ke air terjun.",
+    "sumber": "Wikipedia bahasa Indonesia & KML"
+  },
+  "wisata-0057": {
+    "ringkas": "Desa Rakitan di Kecamatan Madukara, ketinggian 319 m — desa di tepi Sungai Serayu yang berkembang sebagai desa wisata berbasis sungai dan pertanian.",
+    "daya": ["Aliran Sungai Serayu di sisi desa", "Sawah dan kebun warga di dataran 319 m", "Berada di jalur arung jeram Madukara"],
+    "akses": "Ke timur dari kota menuju Madukara lalu Rakitan; jalan aspal sampai desa.",
+    "tips": "Aliran Serayu deras. Jangan berenang di luar area yang ditentukan pemandu.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0058": {
+    "ringkas": "Desa Salamerta di Kecamatan Mandiraja, ketinggian 103 m — desa di dataran rendah Mandiraja yang dikenal karena Bukit Rumpit Bike Park dan hamparan sawahnya.",
+    "daya": ["Bukit Rumpit Bike Park untuk sepeda gunung", "Hamparan sawah Mandiraja yang luas", "Suasana desa dataran rendah yang hangat"],
+    "akses": "Ke tenggara dari kota menuju Mandiraja lalu Salamerta; jalan desa beraspal sempit.",
+    "tips": "Bawa perlengkapan sepeda sendiri bila ingin memakai bike park. Siang hari cukup terik.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0059": {
+    "ringkas": "Desa Wanayasa di Kecamatan Wanayasa, ketinggian 1.211 m — pusat dataran tinggi Wanayasa, kawasan penghasil kentang, kubis, wortel, tomat, dan cabai.",
+    "daya": ["Hamparan kebun sayur dataran tinggi yang luas", "Pasar hasil bumi dan aktivitas tani warga", "Udara sejuk dingin sepanjang tahun"],
+    "fasilitas": ["Pasar dan warung", "Penginapan sederhana", "Jalan kabupaten beraspal"],
+    "akses": "Sekitar 27 km dari kota lewat Banjarmangu menuju Wanayasa; jalan kabupaten beraspal berkelok.",
+    "tips": "Bawa jaket. Pagi hari kabut tebal dan jarak pandang pendek, berkendara pelan.",
+    "sumber": "Wikipedia bahasa Indonesia"
+  },
+  "wisata-0091": {
+    "ringkas": "Makam Dr. Sulistyo, M.Pd di Desa Kalitengah, Kecamatan Purwanegara, pada 190 m — makam tokoh pendidikan yang diziarahi warga, terutama dari kalangan guru dan pelajar.",
+    "daya": ["Makam tokoh pendidikan yang jadi tujuan ziarah", "Suasana pemakaman desa yang tenang", "Berada di dataran rendah Purwanegara"],
+    "akses": "Ke timur dari kota menuju Purwanegara lalu Kalitengah; jalan desa sempit, dilanjutkan berjalan kaki.",
+    "tips": "Berpakaian sopan dan jaga ketenangan. Tanyakan lokasi makam ke warga desa karena penunjuk arah masih terbatas.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0092": {
+    "ringkas": "Makam Keramat Kiai Saget di Desa Karanganyar, Kecamatan Kalibening, pada 1.069 m — makam yang dikeramatkan warga dan menjadi tujuan ziarah di dataran tinggi Kalibening.",
+    "daya": ["Makam keramat yang masih diziarahi warga", "Suasana dataran tinggi Kalibening yang sejuk", "Tradisi ziarah dan kegiatan desa di sekitar makam"],
+    "akses": "Ke timur laut dari kota menuju Kalibening lalu Karanganyar; jalan kabupaten beraspal, bagian akhir jalan desa.",
+    "tips": "Ikuti adat setempat — beberapa makam keramat punya aturan berpakaian dan larangan tertentu.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0093": {
+    "ringkas": "Makam Ki Ageng Maliu di Desa Banjarmangu, Kecamatan Banjarmangu, pada 286 m — makam tokoh penyebar agama yang menjadi tujuan ziarah di dataran rendah Banjarmangu.",
+    "daya": ["Makam tokoh penyebar agama yang jadi tujuan ziarah", "Arsitektur makam bernuansa Jawa", "Berada di jalur kota menuju Banjarmangu"],
+    "akses": "Ke barat laut dari kota menuju Banjarmangu; makam berada di desa yang sama dengan ibu kota kecamatan.",
+    "tips": "Datang pagi atau sore. Berpakaian sopan, dan jangan berfoto di area makam tanpa izin juru kunci.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0094": {
+    "ringkas": "Makam Kolopaking Kuwondo Giri di Desa Blambangan, Kecamatan Bawang, pada 258 m — makam keluarga bangsawan Kolopaking yang menjadi tujuan ziarah di Bawang.",
+    "daya": ["Makam keluarga Kolopaking dengan nisan bergaya lama", "Jejak sejarah kebangsawanan lokal Banjarnegara", "Berada di desa tepi Waduk Jenderal Soedirman"],
+    "akses": "Ke barat dari kota menuju Bawang lalu Blambangan; jalan aspal sampai desa, dilanjutkan jalan setapak.",
+    "tips": "Banyak peziarah pada hari tertentu. Tanyakan ke warga sebelum masuk ke area makam keluarga.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0095": {
+    "ringkas": "Makam Pangeran Walangsungsang di Desa Bakal, Kecamatan Batur, pada 1.750 m — makam yang dikaitkan dengan tokoh penyebar Islam di Jawa Barat, menjadi tujuan ziarah di dataran tinggi Dieng.",
+    "daya": ["Makam tokoh sejarah yang jadi tujuan ziarah", "Suasana dataran tinggi Dieng yang dingin dan berkabut", "Berada di desa Bakal bersama kawah dan bumi perkemahan"],
+    "akses": "Naik ke Dieng melalui Batur lalu Bakal; jalan aspal sampai desa, dilanjutkan setapak.",
+    "tips": "Suhu bisa di bawah 10 °C. Bawa jaket tebal dan alas kaki tertutup karena jalurnya berlumpur.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0096": {
+    "ringkas": "Makam Purbayasa di Desa Pucang, Kecamatan Bawang, pada 241 m — makam tokoh lokal yang diziarahi warga di dataran rendah Bawang.",
+    "daya": ["Makam tokoh lokal yang jadi tujuan ziarah", "Suasana pemakaman desa di dataran rendah", "Berada di jalur menuju Waduk Jenderal Soedirman"],
+    "akses": "Ke barat dari kota menuju Bawang lalu Pucang; jalan desa beraspal sempit.",
+    "tips": "Tanyakan lokasi ke warga karena penunjuk arah belum tersedia. Berpakaian sopan.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0097": {
+    "ringkas": "Makam Sedo Lodji di Desa Petambakan, Kecamatan Madukara, pada 301 m — makam tua yang namanya merujuk pada lodji, bangunan penjaga zaman kolonial, di jalur Madukara.",
+    "daya": ["Makam tua yang berkaitan dengan bangunan lodji kolonial", "Jejak sejarah jalur kereta dan jalan lama Madukara", "Suasana desa yang masih tenang"],
+    "akses": "Ke timur dari kota menuju Madukara lalu Petambakan; jalan desa beraspal.",
+    "tips": "Lokasinya dekat jalur lama. Hati-hati bila berhenti di tepi jalan yang sempit.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0098": {
+    "ringkas": "Makam Sidringo di Desa Sumberejo, Kecamatan Batur, pada 2.002 m — makam di perbatasan Banjarnegara dan Batang, salah satu titik tertinggi yang bisa dicapai kendaraan di dataran tinggi ini.",
+    "daya": ["Makam di ketinggian 2.002 m di perbatasan kabupaten", "Pandangan ke dataran tinggi Dieng dan arah Batang", "Jalur pegunungan yang sepi dan berkabut"],
+    "akses": "Naik ke Dieng melalui Batur lalu Sumberejo; jalan aspal berkelok sampai dekat lokasi, bagian akhir setapak.",
+    "tips": "Kabut bisa sangat tebal. Berkas kendaraan pelan, dan siapkan jaket tebal.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0099": {
+    "ringkas": "Makam Sunan Gripit di Desa Gripit, Kecamatan Banjarmangu, pada 460 m — makam tokoh penyebar agama Islam yang menjadi tujuan ziarah di perbukitan Banjarmangu.",
+    "daya": ["Makam Sunan Gripit yang jadi tujuan ziarah", "Perbukitan Banjarmangu dengan udara sejuk", "Tradisi ziarah yang masih berjalan"],
+    "akses": "Ke barat laut dari kota menuju Banjarmangu lalu Gripit; jalan desa menanjak.",
+    "tips": "Ramai pada bulan tertentu dalam kalender Jawa. Datang di hari biasa bila ingin tenang.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0101": {
+    "ringkas": "Panembahan Adisara Glempang di Desa Glempang, Kecamatan Mandiraja, pada 97 m — situs makam panembahan yang dikeramatkan warga di dataran rendah Mandiraja.",
+    "daya": ["Situs makam panembahan yang jadi tujuan ziarah", "Bangunan cungkup bergaya Jawa", "Berada dekat dengan Bukit Watu Sodong di desa yang sama"],
+    "akses": "Ke tenggara dari kota menuju Mandiraja lalu Glempang; jalan desa beraspal sempit.",
+    "tips": "Berpakaian sopan dan ikuti aturan juru kunci. Gabungkan dengan kunjungan ke Bukit Watu Sodong.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0104": {
+    "ringkas": "Pemakaman Kalipacet di Desa Somawangi, Kecamatan Mandiraja, pada 133 m — pemakaman tua di tepi aliran Kali Pacet yang dikeramatkan warga.",
+    "daya": ["Pemakaman tua yang dikeramatkan warga", "Berada di tepi aliran sungai kecil", "Suasana pedesaan Mandiraja yang tenang"],
+    "akses": "Ke tenggara dari kota menuju Mandiraja lalu Somawangi; jalan desa sempit, dilanjutkan berjalan kaki.",
+    "tips": "Jangan memetik atau memindahkan apa pun dari area makam. Berpakaian sopan.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0109": {
+    "ringkas": "Pendopo Lama Kabupaten Banjarnegara di Desa Banjarkulon, Kecamatan Banjarmangu, pada 297 m — bangunan pendopo peninggalan masa lampau yang menjadi penanda sejarah pemerintahan lama.",
+    "daya": ["Bangunan pendopo lama dengan tiang dan atap joglo", "Jejak sejarah pemerintahan Kabupaten Banjarnegara", "Halaman terbuka di tengah permukiman desa"],
+    "akses": "Ke barat laut dari kota menuju Banjarmangu lalu Banjarkulon; jalan desa beraspal.",
+    "tips": "Bangunan ini cagar budaya — jangan memanjat atau menyentuh bagian kayu yang sudah rapuh.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0115": {
+    "ringkas": "Situs Girilangan di Desa Gumelem Wetan, Kecamatan Susukan, pada 161 m — situs purbakala di dataran rendah Gumelem, satu kawasan dengan kampung batik Gumelem.",
+    "daya": ["Situs purbakala dengan tinggalan batu", "Berada di kawasan kampung batik Gumelem", "Jejak permukiman lama di dataran rendah"],
+    "akses": "Ke tenggara dari kota menuju Susukan lalu Gumelem Wetan; jalan desa beraspal sempit.",
+    "tips": "Ini situs terbuka, bukan objek wisata tertutup. Jangan memindahkan batu atau benda apa pun dari lokasi.",
+    "sumber": "KML & data elevasi"
+  },
+  "wisata-0116": {
+    "ringkas": "Situs Watu Lembu di Desa Banjarkulon, Kecamatan Banjarmangu, pada 284 m — situs batu berukir yang namanya dari bentuk arca lembu, tinggalan masa klasik di Banjarmangu.",
+    "daya": ["Arca batu berbentuk lembu", "Tinggalan masa klasik di dataran rendah Banjarmangu", "Berdekatan dengan Pendopo Lama Kabupaten Banjarnegara"],
+    "akses": "Ke barat laut dari kota menuju Banjarmangu lalu Banjarkulon; jalan desa beraspal.",
+    "tips": "Jangan menyentuh atau duduk di atas arca — batu andesit mudah lapuk. Dokumentasi memakai flash dimatikan.",
+    "sumber": "KML & data elevasi"
+  }
+}

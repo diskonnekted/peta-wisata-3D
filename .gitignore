@@ -1,0 +1,9 @@
+# cache ubin satelit dari tools/ambil_foto.py
+tools/_ubin/
+
+# berkas sementara
+*.tmp
+*.log
+Thumbs.db
+desktop.ini
+.DS_Store
