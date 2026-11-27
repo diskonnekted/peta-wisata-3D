@@ -1,7 +1,8 @@
 """Rapikan penulisan nama destinasi di data/wisata.json.
 
-Cakupan sengaja SEMPIT: hanya kapitalisasi. Tidak ada perubahan tanda baca,
-tidak ada singkatan yang dikembangkan, tidak ada kolom lain yang disentuh.
+Cakupan sengaja SEMPIT: kapitalisasi, ditambah dua pembersihan yang diminta
+pemilik data. Tidak ada singkatan yang dikembangkan, tidak ada kolom lain
+yang disentuh.
 
 Aturan yang dipakai:
   1. Huruf pertama setiap kata kapital, sisanya kecil.
@@ -11,7 +12,9 @@ Aturan yang dipakai:
   3. Singkatan resmi tetap kapital (PUKAS, TRMS, BC) -- yang dilarang adalah
      nama yang SELURUHNYA kapital, bukan singkatan di dalam nama.
   4. Gelar singkat (M.Pd) dan angka Romawi tetap kapital.
-  5. Tanda baca, tanda kutip, dan tanda pisah dibiarkan apa adanya.
+  5. Tanda baca, tanda kutip, dan tanda pisah dibiarkan apa adanya, kecuali
+     tanda baca di ujung nama dan serpihan aksara Jawa yang dibuang lewat
+     buang_sisa().
 
 Pengecualian tunggal: "Tempuran ll" -> "Tempuran II", karena kalau dibiarkan
 aturan 1 justru menghasilkan "Tempuran Ll" yang jelas salah.
@@ -51,8 +54,24 @@ def potong(kata):
     return m.group(1), m.group(2), m.group(3)
 
 
+AKSARA_JAWA = re.compile(r"[\ua980-\ua9df\ua9e0-\ua9ff]+")
+
+
+def buang_sisa(nama):
+    """Buang sisa yang jelas bukan bagian nama, terpisah dari soal kapital.
+
+    Hanya dua hal, sesuai keputusan pemilik data:
+    - tanda baca di ujung nama: "Curug Silanjar," -> "Curug Silanjar";
+    - serpihan aksara Jawa yang terbawa dari KML pada nama candi.
+    """
+    n = AKSARA_JAWA.sub(" ", nama)
+    n = re.sub(r"[,;:]+\s*$", "", n)
+    return re.sub(r"\s{2,}", " ", n).strip()
+
+
 def rapikan(nama):
     n = re.sub(r"\s+", " ", str(nama or "")).strip()
+    n = buang_sisa(n)
     n = re.sub(r"\bll$", "II", n)                  # "Tempuran ll" -> "Tempuran II"
     n = re.sub(r"\bM\.Pd\b", GELAR, n, flags=re.I)
     hasil = []
