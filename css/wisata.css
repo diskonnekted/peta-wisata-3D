@@ -503,6 +503,24 @@ a { color: inherit; }
   background: rgba(255, 255, 255, .3);
 }
 
+.panel-kaki a {
+  color: var(--hutan-600);
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(38, 96, 58, .35);
+}
+
+.panel-kaki a:hover {
+  color: var(--tanah);
+  border-bottom-color: currentColor;
+}
+
+.panel-kaki a:focus-visible {
+  outline: 2px solid var(--hutan-600);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
 /* ═══════════════ Kartu detail ═══════════════ */
 
 #kartu {

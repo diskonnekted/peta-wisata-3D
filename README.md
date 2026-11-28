@@ -63,6 +63,18 @@ pscp -sftp -batch -r -P 64001 -l clasnet-wisat index.html css js vendor data gam
   103.255.133.227:/home/clasnet-wisat/htdocs/wisata.clasnet.id/public/
 ```
 
+Hati-hati saat mengunggah **satu berkas** saja. Kalau tujuan ditulis sebagai folder (berakhiran `/`), `pscp` membuang jalur asalnya dan menaruh berkas di docroot:
+
+```powershell
+# SALAH: menghasilkan public/wisata.css, bukan menimpa css/wisata.css
+pscp ... css/wisata.css 103.255.133.227:/home/clasnet-wisat/htdocs/wisata.clasnet.id/public/
+
+# BENAR: sebutkan nama berkas tujuannya
+pscp ... css/wisata.css 103.255.133.227:/home/clasnet-wisat/htdocs/wisata.clasnet.id/public/css/wisata.css
+```
+
+Sesudah setiap unggah, jalankan lagi `chmod` di atas — `pscp` selalu menimpa berkas lama dengan mode `660`.
+
 ## Membangun ulang data
 
 ```powershell
