@@ -34,6 +34,35 @@ PW.jalur('data/wisata.json')   // -> "…/peta-wisata-3D/data/wisata.json"
 - Jalur di `data/foto.json` disimpan relatif ke akar situs (`gambar/wisata-0019.jpg`) dan dibungkus `PW.jalur` saat dipakai. Jangan menulisnya dengan `/` di depan.
 - Nama berkas **peka huruf besar-kecil** di GitHub Pages (Linux). `Gambar/Foo.JPG` ≠ `gambar/foo.jpg`.
 
+### Hosting produksi
+
+Situs berjalan di `https://wisata.clasnet.id` (HTTP otomatis dialihkan ke HTTPS).
+
+| | |
+|---|---|
+| Docroot | `/home/clasnet-wisat/htdocs/wisata.clasnet.id/public` |
+| Pengguna SSH | `clasnet-wisat` |
+| Port SSH | `64001` |
+
+Yang diunggah ke docroot hanya berkas situs: `index.html`, `css/`, `js/`, `vendor/`, `data/`, `gambar/`. **Jangan** mengunggah `.git/`, `tools/`, `README.md`, atau berkas `.py`. `.nojekyll` khusus GitHub Pages, tidak perlu di sini.
+
+`index.php` bawaan hosting (halaman "Hello World") sudah dipindah ke luar docroot sebagai `../index.php.placeholder.bak`, supaya `index.html` yang dilayani.
+
+Setelah mengunggah, **rapatkan hak akses** — unggahan SFTP mewarisi umask ketat (`660`/`770`) yang bisa membuat berkas ditolak web server:
+
+```sh
+cd /home/clasnet-wisat/htdocs/wisata.clasnet.id/public
+find . -type f -exec chmod 644 {} +
+find . -type d -exec chmod 755 {} +
+```
+
+Dari Windows, unggah per bagian dengan `pscp` (PuTTY) supaya mudah diulang saat hanya sebagian data yang berubah:
+
+```powershell
+pscp -sftp -batch -r -P 64001 -l clasnet-wisat index.html css js vendor data gambar `
+  103.255.133.227:/home/clasnet-wisat/htdocs/wisata.clasnet.id/public/
+```
+
 ## Membangun ulang data
 
 ```powershell
