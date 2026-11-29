@@ -1,6 +1,9 @@
 # cache ubin satelit dari tools/ambil_foto.py
 tools/_ubin/
 
+# dokumen penawaran (docx, pdf, tangkapan layar) — bukan bagian dari situs
+proposal/
+
 # berkas sementara
 *.tmp
 *.log
