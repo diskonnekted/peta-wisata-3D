@@ -270,6 +270,237 @@ window.PW = window.PW || {};
 
   /* ── kartu detail ────────────────────────────────────────── */
 
+  /* ── kartu: galeri geser manual ──────────────────────────── */
+
+  var galeri = {
+    daftar: [],   // daftar URL pada kartu yang sedang terbuka
+    posisi: 0,    // indeks foto aktif
+    siap: false   // pendengar peristiwa sudah dipasang
+  };
+
+  function perbaruiKendali() {
+    var n = galeri.daftar.length;
+    var tunggal = n < 2;
+    var mundur = $('#kartu-mundur');
+    var maju = $('#kartu-maju');
+    var titik = $('#kartu-titik');
+    var hitung = $('#kartu-hitung');
+
+    if (mundur) {
+      mundur.hidden = tunggal;
+      mundur.disabled = galeri.posisi <= 0;
+    }
+    if (maju) {
+      maju.hidden = tunggal;
+      maju.disabled = galeri.posisi >= n - 1;
+    }
+    if (titik) {
+      titik.hidden = tunggal;
+      for (var i = 0; i < titik.children.length; i++) {
+        titik.children[i].setAttribute('aria-selected', i === galeri.posisi ? 'true' : 'false');
+      }
+    }
+    if (hitung) {
+      hitung.hidden = tunggal;
+      hitung.textContent = (galeri.posisi + 1) + '/' + n;
+    }
+  }
+
+  /** Geser ke indeks tertentu (tombol panah, titik, ujung seret).
+   *  Animasi dipasang di panggilan, bukan di CSS: dengan
+   *  scroll-behavior:smooth pada wadah, penulisan scrollLeft saat
+   *  menyeret ikut tertunda dan terasa lengket. */
+  function keFoto(i, halus) {
+    var n = galeri.daftar.length;
+    if (!n) return;
+    galeri.posisi = Math.max(0, Math.min(n - 1, i));
+    var lintasan = $('#kartu-lintasan');
+    var tujuan = lintasan && lintasan.children[galeri.posisi];
+    if (tujuan) {
+      tujuan.scrollIntoView({
+        block: 'nearest',
+        inline: 'center',
+        behavior: halus === false ? 'auto' : 'smooth'
+      });
+    }
+    perbaruiKendali();
+  }
+
+  function lampirkanKendali() {
+    if (galeri.siap) return;
+    galeri.siap = true;
+
+    var lintasan = $('#kartu-lintasan');
+    var mundur = $('#kartu-mundur');
+    var maju = $('#kartu-maju');
+    var titik = $('#kartu-titik');
+
+    function hentikan(e) { e.stopPropagation(); }
+
+    if (mundur) {
+      mundur.addEventListener('click', function (e) {
+        hentikan(e);
+        keFoto(galeri.posisi - 1);
+      });
+    }
+    if (maju) {
+      maju.addEventListener('click', function (e) {
+        hentikan(e);
+        keFoto(galeri.posisi + 1);
+      });
+    }
+    if (titik) {
+      titik.addEventListener('click', function (e) {
+        var b = e.target.closest('button');
+        if (!b) return;
+        hentikan(e);
+        keFoto(parseInt(b.dataset.i, 10) || 0);
+      });
+    }
+
+    if (!lintasan) return;
+
+    // Gulir adalah satu-satunya sumber kebenaran: geser jari, seret
+    // tetikus, dan tombol panah semuanya berakhir di scrollLeft.
+    // Disinkronkan hanya setelah gulir stabil (jeda 120 ms) supaya
+    // kejadian dari animasi lama yang belum selesai tidak menimpa
+    // posisi yang baru saja dipilih pengguna.
+    var sinkron;
+    lintasan.addEventListener('scroll', function () {
+      if (sinkron) clearTimeout(sinkron);
+      sinkron = setTimeout(function () {
+        var lebar = lintasan.clientWidth || 1;
+        var p = Math.round(lintasan.scrollLeft / lebar);
+        p = Math.max(0, Math.min(galeri.daftar.length - 1, p));
+        if (p !== galeri.posisi) {
+          galeri.posisi = p;
+          perbaruiKendali();
+        }
+      }, 120);
+    }, { passive: true });
+
+    lintasan.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowLeft') {
+        e.preventDefault();
+        hentikan(e);
+        keFoto(galeri.posisi - 1);
+      } else if (e.key === 'ArrowRight') {
+        e.preventDefault();
+        hentikan(e);
+        keFoto(galeri.posisi + 1);
+      }
+    });
+
+    // Seret dengan tetikus; peranti sentuh memakai gulir asli.
+    var seret = null;
+    lintasan.addEventListener('pointerdown', function (e) {
+      if (e.pointerType === 'touch' || e.button !== 0) return;
+      seret = { x: e.clientX, kiri: lintasan.scrollLeft, pindah: false };
+      lintasan.classList.add('tarik');
+    });
+    lintasan.addEventListener('pointermove', function (e) {
+      if (!seret) return;
+      var dx = e.clientX - seret.x;
+      if (Math.abs(dx) > 3) seret.pindah = true;
+      lintasan.scrollLeft = seret.kiri - dx;
+    });
+    function lepasSeret() {
+      if (!seret) return;
+      var lebar = lintasan.clientWidth || 1;
+      var tujuan = Math.round(lintasan.scrollLeft / lebar);
+      var pernah = seret.pindah;
+      seret = pernah ? { pindah: true } : null;
+      lintasan.classList.remove('tarik');
+      keFoto(tujuan, false);
+      if (pernah) setTimeout(function () { seret = null; }, 0);
+    }
+    lintasan.addEventListener('pointerup', lepasSeret);
+    lintasan.addEventListener('pointercancel', lepasSeret);
+    lintasan.addEventListener('pointerleave', lepasSeret);
+
+    // Klik sisa setelah menyeret jangan diteruskan ke peta.
+    lintasan.addEventListener('click', function (e) {
+      if (seret && seret.pindah) hentikan(e);
+    }, true);
+  }
+
+  /** Susun ulang lintasan untuk daftar foto baru. */
+  function isiGaleri(daftar) {
+    var lintasan = $('#kartu-lintasan');
+    var titik = $('#kartu-titik');
+    if (!lintasan) return;
+
+    galeri.daftar = daftar.slice();
+    galeri.posisi = 0;
+    lampirkanKendali();
+
+    // sisakan satu bingkai sebagai cetakan, buang sisanya
+    while (lintasan.children.length > 1) {
+      lintasan.removeChild(lintasan.lastChild);
+    }
+    var induk = lintasan.firstElementChild;
+    if (!induk) {
+      induk = el('figure', 'kartu-bingkai');
+      induk.id = 'kartu-bingkai';
+      lintasan.appendChild(induk);
+    }
+    while (induk.children.length > 1) induk.removeChild(induk.lastChild);
+
+    if (titik) titik.innerHTML = '';
+
+    for (var i = 0; i < daftar.length; i++) {
+      var fig = i === 0 ? induk : el('figure', 'kartu-bingkai');
+      var im = fig.querySelector('img');
+      if (!im) {
+        im = document.createElement('img');
+        im.draggable = false;
+        fig.appendChild(im);
+      }
+      im.src = daftar[i];
+      im.alt = daftar.length > 1
+        ? 'Foto ' + (i + 1) + ' dari ' + daftar.length
+        : 'Foto ' + daftar.length + ' lokasi';
+      im.hidden = false;
+      if (fig !== induk) lintasan.appendChild(fig);
+
+      if (titik) {
+        var b = el('button');
+        b.type = 'button';
+        b.dataset.i = i;
+        b.setAttribute('role', 'tab');
+        b.setAttribute('aria-label', 'Foto ' + (i + 1));
+        b.setAttribute('aria-selected', i === 0 ? 'true' : 'false');
+        titik.appendChild(b);
+      }
+    }
+
+    if (daftar.length === 1) {
+      var satu = induk.querySelector('img');
+      if (satu) satu.alt = 'Foto ' + daftar.length + ' lokasi';
+    }
+
+    lintasan.scrollLeft = 0;
+    perbaruiKendali();
+  }
+
+  /** Kosongkan galeri, sisakan lambang kategori. */
+  function kosongkanGaleri() {
+    var lintasan = $('#kartu-lintasan');
+    if (lintasan) {
+      galeri.daftar = [];
+      galeri.posisi = 0;
+      while (lintasan.children.length > 1) {
+        lintasan.removeChild(lintasan.lastChild);
+      }
+      var im = lintasan.querySelector('img');
+      if (im) {
+        im.hidden = true;
+        im.removeAttribute('src');
+      }
+    }
+    perbaruiKendali();
+  }
+
   function barisMeta(kunci, nilai, kosong) {
     var dt = el('dt', null, kunci);
     var dd = el('dd', kosong ? 'nihil' : null, nilai);
@@ -292,37 +523,40 @@ window.PW = window.PW || {};
       campur(info.warna, '#0a1a12', 0.42) + ' 62%, ' +
       campur(info.warna, '#061009', 0.62) + ' 100%)';
 
-    var img = $('#kartu-foto');
+    // Galeri foto lebih diutamakan; foto tunggal lama jadi cadangan.
+    // ?v= dari _meta.versi memaksa peramban mengambil foto terbaru
+    // setiap kali galeri diregenerasi.
+    var daftar = [];
+    var sumberGaleri = (PW.galeri && PW.galeri[it.id]) || [];
+    var versi = (PW.galeri && PW.galeri._meta && PW.galeri._meta.versi)
+      ? '?v=' + PW.galeri._meta.versi : '';
+    if (sumberGaleri.length) {
+      daftar = sumberGaleri.map(function (p) {
+        return PW.jalur('gambar/' + p) + versi;
+      });
+    }
+
     var pfoto = PW.foto && PW.foto[it.id];
-    var src = '';
-    if (pfoto && pfoto.berkas) {
-      src = PW.jalur(pfoto.berkas);
-    } else if (it.foto) {
-      src = it.foto.indexOf('http') === 0
-        ? it.foto
-        : PW.jalur('gambar/' + it.foto.split('/').pop());
+    if (!daftar.length) {
+      if (pfoto && pfoto.berkas) {
+        daftar = [PW.jalur(pfoto.berkas)];
+      } else if (it.foto) {
+        daftar = [it.foto.indexOf('http') === 0
+          ? it.foto
+          : PW.jalur('gambar/' + it.foto.split('/').pop())];
+      }
     }
-    if (src) {
-      img.hidden = false;
-      img.onerror = function () {
-        img.hidden = true;
-        img.removeAttribute('src');
-        $('#kartu-lambang').hidden = false;
-        var s2 = $('#kartu-sumber');
-        if (s2) s2.hidden = true;
-      };
-      img.src = src;
-      img.alt = 'Foto ' + it.nama;
-      media.hidden = false;
-    } else {
-      img.hidden = true;
-      img.removeAttribute('src');
-      media.hidden = false;
-    }
+
+    if (daftar.length) isiGaleri(daftar);
+    else kosongkanGaleri();
+    media.hidden = false;
 
     var sum = $('#kartu-sumber');
     if (sum) {
-      if (src && pfoto && pfoto.sumber) {
+      if (sumberGaleri.length) {
+        sum.textContent = 'Foto lokasi · Banjarnegara';
+        sum.hidden = false;
+      } else if (daftar.length && pfoto && pfoto.sumber) {
         sum.textContent = pfoto.sumber === 'Esri World Imagery'
           ? 'Potret satelit · Esri'
           : (pfoto.sumber === 'Wikimedia Commons'
@@ -334,7 +568,7 @@ window.PW = window.PW || {};
     }
 
     $('#kartu-lambang').innerHTML = IKON[info.kunci] || IKON.kota;
-    $('#kartu-lambang').hidden = !!src;
+    $('#kartu-lambang').hidden = !!daftar.length;
     $('#kartu-kat').textContent =
       PW.namaJenis(PW.jenisIkon(it, it.kategori ? 'wisata' : 'kota')) + ' · ' + info.nama;
 

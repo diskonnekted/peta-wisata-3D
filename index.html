@@ -6,7 +6,7 @@
 <title>Peta Wisata 3D Kabupaten Banjarnegara — Dari Puncak Prau sampai Riak Serayu</title>
 <meta name="description" content="Jelajahi 132 destinasi wisata Kabupaten Banjarnegara dalam peta tiga dimensi: batas kecamatan dan desa, jalan, sungai, serta relief Pegunungan Dieng.">
 <meta name="theme-color" content="#12331f">
-<link rel="stylesheet" href="css/wisata.css">
+<link rel="stylesheet" href="css/wisata.css?v=2">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%2312331f'/><path d='M5 24l7-12 5 8 3-4 7 8z' fill='%237fd39b'/></svg>">
 </head>
 <body>
@@ -89,10 +89,22 @@
 <article id="kartu" hidden aria-live="polite">
   <button class="kartu-tutup" id="kartu-tutup" aria-label="Tutup">×</button>
   <div class="kartu-media" id="kartu-media">
-    <img id="kartu-foto" alt="" hidden>
+    <div class="kartu-lintasan" id="kartu-lintasan" tabindex="0"
+         role="group" aria-label="Galeri foto — geser atau pakai tombol panah">
+      <figure class="kartu-bingkai" id="kartu-bingkai">
+        <img id="kartu-foto" alt="" hidden draggable="false">
+      </figure>
+    </div>
     <div class="kartu-lambang" id="kartu-lambang"></div>
     <p class="kartu-kat" id="kartu-kat"></p>
     <p class="kartu-sumber" id="kartu-sumber" hidden></p>
+    <button class="kartu-panah kartu-panah-kiri" id="kartu-mundur" type="button"
+            aria-label="Foto sebelumnya" hidden>&#8249;</button>
+    <button class="kartu-panah kartu-panah-kanan" id="kartu-maju" type="button"
+            aria-label="Foto berikutnya" hidden>&#8250;</button>
+    <div class="kartu-titik" id="kartu-titik" role="tablist"
+         aria-label="Pilih foto" hidden></div>
+    <p class="kartu-hitung" id="kartu-hitung" hidden aria-hidden="true"></p>
   </div>
   <div class="kartu-isi">
     <h2 id="kartu-nama"></h2>
@@ -204,10 +216,10 @@
 
 <script src="vendor/three.min.js"></script>
 <script src="vendor/OrbitControls.js"></script>
-<script src="js/data.js"></script>
+<script src="js/data.js?v=2"></script>
 <script src="js/build.js"></script>
 <script src="js/ikon.js"></script>
-<script src="js/ui.js"></script>
-<script src="js/app.js"></script>
+<script src="js/ui.js?v=2"></script>
+<script src="js/app.js?v=2"></script>
 </body>
 </html>

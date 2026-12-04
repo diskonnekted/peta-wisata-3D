@@ -115,7 +115,7 @@ window.PW = window.PW || {};
 
   /* ═══════════ pemuatan dan pembangunan ═══════════ */
 
-  var TAHAP_AWAL = ['ringkasan', 'wisata', 'info', 'foto', 'kecamatan', 'banjarnegara_terrain', 'fasilitas_kota'];
+  var TAHAP_AWAL = ['ringkasan', 'wisata', 'info', 'foto', 'galeri', 'kecamatan', 'banjarnegara_terrain', 'fasilitas_kota'];
   var TAHAP_LANJUT = ['desa', 'jalan', 'sungai', 'banjarnegara_water',
     'banjarnegara_buildings', 'banjarnegara_trees',
     'banjarnegara_forest_clumps'];
@@ -125,6 +125,7 @@ window.PW = window.PW || {};
     wisata: 'Memuat destinasi wisata…',
     info: 'Menyiapkan keterangan destinasi…',
     foto: 'Memasang foto destinasi…',
+    galeri: 'Memuat galeri foto destinasi…',
     kecamatan: 'Menyiapkan batas kecamatan…',
     banjarnegara_terrain: 'Membangun relief Pegunungan Dieng…',
     fasilitas_kota: 'Menandai fasilitas pusat kota…',
@@ -149,6 +150,7 @@ window.PW = window.PW || {};
       PW.wisata = hasil.wisata;
       PW.info = hasil.info || {};
       PW.foto = hasil.foto || {};
+      PW.galeri = hasil.galeri || {};
       PW.kecamatan = hasil.kecamatan;
       PW.fasilitas = hasil.fasilitas_kota || [];
 

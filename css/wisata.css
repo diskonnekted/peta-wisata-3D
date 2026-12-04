@@ -574,18 +574,122 @@ a { color: inherit; }
   background: var(--hutan-700);
   overflow: hidden;
 }
+
+/* ── slider manual ────────────────────────────────────────────
+   Lintasan bergulir mendatar dengan scroll-snap. Tidak ada
+   autoplay: foto hanya berganti bila pengguna menggeser,
+   menekan tombol panah, atau memilih titik. */
+.kartu-lintasan {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  overscroll-behavior-x: contain;
+  touch-action: pan-x;
+  cursor: grab;
+}
+.kartu-lintasan::-webkit-scrollbar { display: none; }
+.kartu-lintasan.tarik { cursor: grabbing; }
+.kartu-lintasan.tarik .kartu-bingkai { scroll-snap-align: none; }
+
+.kartu-bingkai {
+  position: relative;
+  flex: 0 0 100%;
+  width: 100%;
+  height: 100%;
+  /* buang margin default <figure> (40px) — merusak posisi snap */
+  margin: 0;
+  scroll-snap-align: center;
+  scroll-snap-stop: always;
+}
 .kartu-media img {
   width: 100%; height: 100%;
   object-fit: cover;
   display: block;
+  -webkit-user-drag: none;
+  user-select: none;
 }
 /* display:block mengalahkan [hidden] — dipulihkan */
 .kartu-media img[hidden] { display: none; }
+
 .kartu-media::after {
   content: "";
   position: absolute; inset: 0;
+  pointer-events: none;
   background: linear-gradient(to top, rgba(10, 26, 18, .72), rgba(10, 26, 18, .06) 62%);
 }
+
+.kartu-panah {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 3;
+  width: 30px; height: 30px;
+  display: grid;
+  place-items: center;
+  font-size: 18px;
+  line-height: 1;
+  color: #fff;
+  border-radius: 50%;
+  background: rgba(10, 26, 18, .42);
+  backdrop-filter: blur(6px);
+  transition: background .16s, opacity .16s;
+}
+.kartu-panah:hover { background: rgba(10, 26, 18, .68); }
+.kartu-panah[hidden] { display: none; }
+.kartu-panah[disabled] { opacity: .3; cursor: default; }
+.kartu-panah-kiri { left: 10px; }
+.kartu-panah-kanan { right: 10px; }
+
+.kartu-titik {
+  position: absolute;
+  left: 50%; bottom: 9px;
+  transform: translateX(-50%);
+  z-index: 3;
+  display: flex;
+  gap: 6px;
+  max-width: 60%;
+  padding: 3px 7px;
+  border-radius: 999px;
+  background: rgba(10, 26, 18, .42);
+  backdrop-filter: blur(6px);
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.kartu-titik::-webkit-scrollbar { display: none; }
+.kartu-titik[hidden] { display: none; }
+.kartu-titik button {
+  flex: none;
+  width: 7px; height: 7px;
+  padding: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, .42);
+  transition: background .16s, transform .16s;
+}
+.kartu-titik button:hover { background: rgba(255, 255, 255, .72); }
+.kartu-titik button[aria-selected="true"] {
+  background: #fff;
+  transform: scale(1.22);
+}
+
+.kartu-hitung {
+  position: absolute;
+  right: 12px; bottom: 10px;
+  z-index: 3;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .04em;
+  font-variant-numeric: tabular-nums;
+  color: rgba(255, 255, 255, .95);
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: rgba(10, 26, 18, .46);
+  backdrop-filter: blur(6px);
+}
+.kartu-hitung[hidden] { display: none; }
 .kartu-lambang {
   position: absolute;
   inset: 0;
