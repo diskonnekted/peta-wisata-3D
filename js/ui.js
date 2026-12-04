@@ -422,6 +422,15 @@ window.PW = window.PW || {};
     lintasan.addEventListener('click', function (e) {
       if (seret && seret.pindah) hentikan(e);
     }, true);
+
+    // klik pada foto membuka pratinjau layar penuh
+    // (pendengar urutan gelembung — dilewati otomatis setelah seret)
+    lintasan.addEventListener('click', function (e) {
+      var bingkai = e.target.closest('.kartu-bingkai');
+      if (!bingkai) return;
+      var i = Array.prototype.indexOf.call(lintasan.children, bingkai);
+      if (i >= 0) bukaPratinjau(i);
+    });
   }
 
   /** Susun ulang lintasan untuk daftar foto baru. */
@@ -499,6 +508,141 @@ window.PW = window.PW || {};
       }
     }
     perbaruiKendali();
+  }
+
+  /* ── pratinjau foto layar penuh (lightbox) ───────────────── */
+
+  var pratinjau = { terbuka: false, posisi: 0, siap: false };
+
+  function perbaruiPratinjau() {
+    var n = galeri.daftar.length;
+    if (!n) return;
+    if (pratinjau.posisi < 0) pratinjau.posisi = 0;
+    if (pratinjau.posisi > n - 1) pratinjau.posisi = n - 1;
+
+    var foto = $('#pratinjau-foto');
+    if (foto) {
+      foto.src = galeri.daftar[pratinjau.posisi] || '';
+      var salinan = $('#kartu-lintasan') &&
+        $('#kartu-lintasan').children[pratinjau.posisi] &&
+        $('#kartu-lintasan').children[pratinjau.posisi].querySelector('img');
+      foto.alt = (salinan && salinan.alt) || 'Foto';
+    }
+
+    var tunggal = n < 2;
+    var mundur = $('#pratinjau-mundur');
+    var maju = $('#pratinjau-maju');
+    var hitung = $('#pratinjau-hitung');
+    if (mundur) {
+      mundur.hidden = tunggal;
+      mundur.disabled = pratinjau.posisi <= 0;
+    }
+    if (maju) {
+      maju.hidden = tunggal;
+      maju.disabled = pratinjau.posisi >= n - 1;
+    }
+    if (hitung) {
+      hitung.hidden = tunggal;
+      hitung.textContent = (pratinjau.posisi + 1) + '/' + n;
+    }
+  }
+
+  function bukaPratinjau(i) {
+    if (!galeri.daftar.length) return;
+    i = i || 0;
+    lampirkanPratinjau();
+    var p = $('#pratinjau');
+    if (!p) return;
+    pratinjau.terbuka = true;
+    pratinjau.posisi = Math.max(0, Math.min(galeri.daftar.length - 1, i));
+    p.hidden = false;
+    perbaruiPratinjau();
+    var tutup = $('#pratinjau-tutup');
+    if (tutup) tutup.focus();
+  }
+
+  function tutupPratinjau() {
+    pratinjau.terbuka = false;
+    var p = $('#pratinjau');
+    if (p) p.hidden = true;
+    var foto = $('#pratinjau-foto');
+    if (foto) foto.removeAttribute('src');
+    // kembalikan fokus ke galeri kartu
+    var lintasan = $('#kartu-lintasan');
+    if (lintasan) lintasan.focus();
+  }
+
+  function lampirkanPratinjau() {
+    if (pratinjau.siap) return;
+    pratinjau.siap = true;
+
+    var p = $('#pratinjau');
+    if (!p) return;
+
+    // seluruh interaksi di dalam overlay jangan diteruskan ke peta
+    p.addEventListener('click', function (e) {
+      e.stopPropagation();
+      if (e.target === p) tutupPratinjau();   // klik latar gelap menutup
+    });
+
+    // papan tunas saat fokus berada di dalam overlay:
+    // ditangani di sini (bukan hanya di document) sebab stopPropagation
+    // mentah justru memblokir penangan Esc di document.
+    p.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') {
+        e.preventDefault();
+        tutupPratinjau();
+      } else if (e.key === 'ArrowLeft' && pratinjau.posisi > 0) {
+        e.preventDefault();
+        pratinjau.posisi -= 1;
+        perbaruiPratinjau();
+      } else if (e.key === 'ArrowRight' && pratinjau.posisi < galeri.daftar.length - 1) {
+        e.preventDefault();
+        pratinjau.posisi += 1;
+        perbaruiPratinjau();
+      }
+      e.stopPropagation();   // kunci apa pun di overlay tak bocor ke peta
+    });
+
+    var tutup = $('#pratinjau-tutup');
+    if (tutup) tutup.addEventListener('click', function (e) {
+      e.stopPropagation();
+      tutupPratinjau();
+    });
+
+    var mundur = $('#pratinjau-mundur');
+    if (mundur) mundur.addEventListener('click', function (e) {
+      e.stopPropagation();
+      pratinjau.posisi -= 1;
+      perbaruiPratinjau();
+    });
+
+    var maju = $('#pratinjau-maju');
+    if (maju) maju.addEventListener('click', function (e) {
+      e.stopPropagation();
+      pratinjau.posisi += 1;
+      perbaruiPratinjau();
+    });
+
+    // papan tunas: Esc menutup, panah berpindah foto
+    document.addEventListener('keydown', function (e) {
+      if (!pratinjau.terbuka) return;
+      if (e.key === 'Escape') {
+        e.preventDefault();
+        e.stopPropagation();
+        tutupPratinjau();
+      } else if (e.key === 'ArrowLeft' && pratinjau.posisi > 0) {
+        e.preventDefault();
+        e.stopPropagation();
+        pratinjau.posisi -= 1;
+        perbaruiPratinjau();
+      } else if (e.key === 'ArrowRight' && pratinjau.posisi < galeri.daftar.length - 1) {
+        e.preventDefault();
+        e.stopPropagation();
+        pratinjau.posisi += 1;
+        perbaruiPratinjau();
+      }
+    });
   }
 
   function barisMeta(kunci, nilai, kosong) {

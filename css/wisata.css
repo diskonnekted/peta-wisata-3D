@@ -609,6 +609,7 @@ a { color: inherit; }
   width: 100%; height: 100%;
   object-fit: cover;
   display: block;
+  cursor: zoom-in;
   -webkit-user-drag: none;
   user-select: none;
 }
@@ -1467,3 +1468,97 @@ a { color: inherit; }
     transition-duration: .01ms !important;
   }
 }
+
+/* ── pratinjau foto (lightbox) ────────────────────────────────
+   Terbuka saat foto pada kartu diklik. Menutup dengan tombol
+   ×, klik latar gelap, atau tombol Esc; berpindah foto dengan
+   tombol panah, klik, atau tombol panah papan tunas. */
+.pratinjau {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(6, 14, 10, .92);
+  backdrop-filter: blur(10px);
+  animation: pratinjau-muncul .18s ease-out;
+}
+.pratinjau[hidden] { display: none; }
+
+@keyframes pratinjau-muncul {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.pratinjau-bingkai {
+  margin: 0;
+  max-width: min(92vw, 1100px);
+  max-height: 88vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.pratinjau-bingkai img {
+  max-width: 100%;
+  max-height: 88vh;
+  object-fit: contain;
+  border-radius: 10px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, .55);
+  user-select: none;
+  -webkit-user-drag: none;
+  animation: pratinjau-foto-muncul .2s ease-out;
+}
+
+@keyframes pratinjau-foto-muncul {
+  from { opacity: 0; transform: scale(.965); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.pratinjau-tutup {
+  position: absolute;
+  top: 14px; right: 16px;
+  width: 40px; height: 40px;
+  font-size: 24px;
+  line-height: 1;
+  color: #fff;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, .1);
+  transition: background .16s;
+}
+.pratinjau-tutup:hover { background: rgba(255, 255, 255, .24); }
+
+.pratinjau-panah {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 46px; height: 46px;
+  display: grid;
+  place-items: center;
+  font-size: 30px;
+  line-height: 1;
+  color: #fff;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, .1);
+  transition: background .16s, opacity .16s;
+}
+.pratinjau-panah:hover { background: rgba(255, 255, 255, .24); }
+.pratinjau-panah[hidden] { display: none; }
+.pratinjau-panah[disabled] { opacity: .25; cursor: default; }
+.pratinjau-panah-kiri { left: 18px; }
+.pratinjau-panah-kanan { right: 18px; }
+
+.pratinjau-hitung {
+  position: absolute;
+  left: 50%; bottom: 18px;
+  transform: translateX(-50%);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .06em;
+  font-variant-numeric: tabular-nums;
+  color: rgba(255, 255, 255, .95);
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, .12);
+}
+.pratinjau-hitung[hidden] { display: none; }

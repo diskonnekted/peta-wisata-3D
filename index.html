@@ -6,7 +6,7 @@
 <title>Peta Wisata 3D Kabupaten Banjarnegara — Dari Puncak Prau sampai Riak Serayu</title>
 <meta name="description" content="Jelajahi 132 destinasi wisata Kabupaten Banjarnegara dalam peta tiga dimensi: batas kecamatan dan desa, jalan, sungai, serta relief Pegunungan Dieng.">
 <meta name="theme-color" content="#12331f">
-<link rel="stylesheet" href="css/wisata.css?v=2">
+<link rel="stylesheet" href="css/wisata.css?v=3">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%2312331f'/><path d='M5 24l7-12 5 8 3-4 7 8z' fill='%237fd39b'/></svg>">
 </head>
 <body>
@@ -214,12 +214,27 @@
 </div>
 <div id="pengumuman" role="status" aria-live="polite"></div>
 
+<!-- pratinjau foto layar penuh (lightbox) -->
+<div class="pratinjau" id="pratinjau" hidden role="dialog" aria-modal="true"
+     aria-label="Pratinjau foto">
+  <button class="pratinjau-tutup" id="pratinjau-tutup" type="button"
+          aria-label="Tutup pratinjau">&times;</button>
+  <button class="pratinjau-panah pratinjau-panah-kiri" id="pratinjau-mundur"
+          type="button" aria-label="Foto sebelumnya" hidden>&#8249;</button>
+  <figure class="pratinjau-bingkai">
+    <img id="pratinjau-foto" alt="" draggable="false">
+  </figure>
+  <button class="pratinjau-panah pratinjau-panah-kanan" id="pratinjau-maju"
+          type="button" aria-label="Foto berikutnya" hidden>&#8250;</button>
+  <p class="pratinjau-hitung" id="pratinjau-hitung" hidden aria-hidden="true"></p>
+</div>
+
 <script src="vendor/three.min.js"></script>
 <script src="vendor/OrbitControls.js"></script>
 <script src="js/data.js?v=2"></script>
 <script src="js/build.js"></script>
 <script src="js/ikon.js"></script>
-<script src="js/ui.js?v=2"></script>
+<script src="js/ui.js?v=3"></script>
 <script src="js/app.js?v=2"></script>
 </body>
 </html>
